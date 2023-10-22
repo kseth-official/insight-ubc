@@ -3,7 +3,9 @@ This is a full stack web application for querying historical UBC Course Section 
 
 Most of the code in this repository was written from scratch, with some starter code provided by my university. 
 
-Ultimately, **I achieved a 98% score for this project and an A+ in the associated course** in April 2023.
+My work is visible in all items related to the Dataset Processor (my partner worked on the Query Engine).
+
+Ultimately, **we achieved a 98% score for this project and I received an A+ in the associated course** in April 2023.
 
 To run this project, clone and perform the following steps:
 
