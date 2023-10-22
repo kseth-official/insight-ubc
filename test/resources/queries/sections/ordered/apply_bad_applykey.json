@@ -1,0 +1,32 @@
+{
+	"title": "In sections dataset sections grouped by Department, find all entries; show Department and countCourse, where countCourse is the SUM of Pass and countC_urse is the SUM of Pass; sort in ascending order by Department.",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"countCourse"
+			],
+			"ORDER": "sections_dept"
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"countCourse": {
+						"SUM": "sections_pass"
+					}
+				},
+				{
+					"countC_urse": {
+						"SUM": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

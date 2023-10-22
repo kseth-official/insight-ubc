@@ -1,0 +1,15 @@
+{
+  "title": "Reject if input does not contain a BODY",
+  "input": {
+   "OPTIONS":{
+      "COLUMNS":[
+         "ubc_dept",
+         "ubc_id",
+         "ubc_avg"
+      ],
+      "ORDER":"ubc_avg"
+   }
+},
+  "errorExpected": true,
+  "expected": "InsightError"
+}

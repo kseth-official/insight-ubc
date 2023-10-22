@@ -1,0 +1,20 @@
+{
+  "title": "Reject if MCOMPARISON mkey has more than one underscore",
+  "input": {
+   "WHERE":{
+      "EQ":{
+         "ubc__avg":95
+      }
+   },
+   "OPTIONS":{
+      "COLUMNS":[
+         "ubc_dept",
+         "ubc_id",
+         "ubc_avg"
+      ],
+      "ORDER":"ubc_avg"
+   }
+},
+  "errorExpected": true,
+  "expected": "InsightError"
+}

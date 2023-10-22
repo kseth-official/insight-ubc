@@ -1,0 +1,1916 @@
+{
+	"title": "c2 apply_count",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_id",
+				"countCourse"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_id"
+			],
+			"APPLY": [
+				{
+					"countCourse": {
+						"COUNT": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_id": "100",
+			"countCourse": 711
+		},
+		{
+			"sections_id": "101",
+			"countCourse": 907
+		},
+		{
+			"sections_id": "102",
+			"countCourse": 683
+		},
+		{
+			"sections_id": "103",
+			"countCourse": 307
+		},
+		{
+			"sections_id": "104",
+			"countCourse": 154
+		},
+		{
+			"sections_id": "105",
+			"countCourse": 182
+		},
+		{
+			"sections_id": "106",
+			"countCourse": 23
+		},
+		{
+			"sections_id": "107",
+			"countCourse": 37
+		},
+		{
+			"sections_id": "108",
+			"countCourse": 30
+		},
+		{
+			"sections_id": "109",
+			"countCourse": 39
+		},
+		{
+			"sections_id": "110",
+			"countCourse": 438
+		},
+		{
+			"sections_id": "111",
+			"countCourse": 337
+		},
+		{
+			"sections_id": "112",
+			"countCourse": 689
+		},
+		{
+			"sections_id": "113",
+			"countCourse": 117
+		},
+		{
+			"sections_id": "114",
+			"countCourse": 89
+		},
+		{
+			"sections_id": "115",
+			"countCourse": 18
+		},
+		{
+			"sections_id": "116",
+			"countCourse": 41
+		},
+		{
+			"sections_id": "117",
+			"countCourse": 25
+		},
+		{
+			"sections_id": "118",
+			"countCourse": 43
+		},
+		{
+			"sections_id": "119",
+			"countCourse": 16
+		},
+		{
+			"sections_id": "120",
+			"countCourse": 132
+		},
+		{
+			"sections_id": "121",
+			"countCourse": 294
+		},
+		{
+			"sections_id": "122",
+			"countCourse": 137
+		},
+		{
+			"sections_id": "123",
+			"countCourse": 123
+		},
+		{
+			"sections_id": "125",
+			"countCourse": 42
+		},
+		{
+			"sections_id": "126",
+			"countCourse": 1
+		},
+		{
+			"sections_id": "127",
+			"countCourse": 1
+		},
+		{
+			"sections_id": "130",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "131",
+			"countCourse": 11
+		},
+		{
+			"sections_id": "135",
+			"countCourse": 10
+		},
+		{
+			"sections_id": "140",
+			"countCourse": 146
+		},
+		{
+			"sections_id": "141",
+			"countCourse": 25
+		},
+		{
+			"sections_id": "148",
+			"countCourse": 18
+		},
+		{
+			"sections_id": "149",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "150",
+			"countCourse": 181
+		},
+		{
+			"sections_id": "151",
+			"countCourse": 43
+		},
+		{
+			"sections_id": "152",
+			"countCourse": 62
+		},
+		{
+			"sections_id": "153",
+			"countCourse": 16
+		},
+		{
+			"sections_id": "154",
+			"countCourse": 21
+		},
+		{
+			"sections_id": "155",
+			"countCourse": 16
+		},
+		{
+			"sections_id": "157",
+			"countCourse": 15
+		},
+		{
+			"sections_id": "158",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "159",
+			"countCourse": 33
+		},
+		{
+			"sections_id": "160",
+			"countCourse": 52
+		},
+		{
+			"sections_id": "161",
+			"countCourse": 16
+		},
+		{
+			"sections_id": "163",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "164",
+			"countCourse": 26
+		},
+		{
+			"sections_id": "167",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "170",
+			"countCourse": 48
+		},
+		{
+			"sections_id": "171",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "172",
+			"countCourse": 4
+		},
+		{
+			"sections_id": "173",
+			"countCourse": 1
+		},
+		{
+			"sections_id": "178",
+			"countCourse": 1
+		},
+		{
+			"sections_id": "180",
+			"countCourse": 108
+		},
+		{
+			"sections_id": "182",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "183",
+			"countCourse": 28
+		},
+		{
+			"sections_id": "184",
+			"countCourse": 99
+		},
+		{
+			"sections_id": "190",
+			"countCourse": 39
+		},
+		{
+			"sections_id": "191",
+			"countCourse": 28
+		},
+		{
+			"sections_id": "200",
+			"countCourse": 687
+		},
+		{
+			"sections_id": "201",
+			"countCourse": 511
+		},
+		{
+			"sections_id": "202",
+			"countCourse": 256
+		},
+		{
+			"sections_id": "203",
+			"countCourse": 88
+		},
+		{
+			"sections_id": "204",
+			"countCourse": 85
+		},
+		{
+			"sections_id": "205",
+			"countCourse": 89
+		},
+		{
+			"sections_id": "206",
+			"countCourse": 69
+		},
+		{
+			"sections_id": "207",
+			"countCourse": 74
+		},
+		{
+			"sections_id": "208",
+			"countCourse": 53
+		},
+		{
+			"sections_id": "209",
+			"countCourse": 29
+		},
+		{
+			"sections_id": "210",
+			"countCourse": 344
+		},
+		{
+			"sections_id": "211",
+			"countCourse": 164
+		},
+		{
+			"sections_id": "212",
+			"countCourse": 74
+		},
+		{
+			"sections_id": "213",
+			"countCourse": 120
+		},
+		{
+			"sections_id": "214",
+			"countCourse": 11
+		},
+		{
+			"sections_id": "215",
+			"countCourse": 139
+		},
+		{
+			"sections_id": "216",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "217",
+			"countCourse": 108
+		},
+		{
+			"sections_id": "218",
+			"countCourse": 86
+		},
+		{
+			"sections_id": "219",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "220",
+			"countCourse": 291
+		},
+		{
+			"sections_id": "221",
+			"countCourse": 331
+		},
+		{
+			"sections_id": "222",
+			"countCourse": 152
+		},
+		{
+			"sections_id": "223",
+			"countCourse": 113
+		},
+		{
+			"sections_id": "224",
+			"countCourse": 68
+		},
+		{
+			"sections_id": "225",
+			"countCourse": 74
+		},
+		{
+			"sections_id": "226",
+			"countCourse": 36
+		},
+		{
+			"sections_id": "227",
+			"countCourse": 98
+		},
+		{
+			"sections_id": "228",
+			"countCourse": 11
+		},
+		{
+			"sections_id": "229",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "230",
+			"countCourse": 101
+		},
+		{
+			"sections_id": "231",
+			"countCourse": 109
+		},
+		{
+			"sections_id": "232",
+			"countCourse": 42
+		},
+		{
+			"sections_id": "233",
+			"countCourse": 77
+		},
+		{
+			"sections_id": "234",
+			"countCourse": 69
+		},
+		{
+			"sections_id": "235",
+			"countCourse": 142
+		},
+		{
+			"sections_id": "236",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "238",
+			"countCourse": 19
+		},
+		{
+			"sections_id": "239",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "240",
+			"countCourse": 84
+		},
+		{
+			"sections_id": "241",
+			"countCourse": 112
+		},
+		{
+			"sections_id": "243",
+			"countCourse": 6
+		},
+		{
+			"sections_id": "244",
+			"countCourse": 23
+		},
+		{
+			"sections_id": "245",
+			"countCourse": 26
+		},
+		{
+			"sections_id": "249",
+			"countCourse": 7
+		},
+		{
+			"sections_id": "250",
+			"countCourse": 199
+		},
+		{
+			"sections_id": "251",
+			"countCourse": 94
+		},
+		{
+			"sections_id": "252",
+			"countCourse": 22
+		},
+		{
+			"sections_id": "253",
+			"countCourse": 74
+		},
+		{
+			"sections_id": "254",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "255",
+			"countCourse": 79
+		},
+		{
+			"sections_id": "256",
+			"countCourse": 33
+		},
+		{
+			"sections_id": "257",
+			"countCourse": 53
+		},
+		{
+			"sections_id": "259",
+			"countCourse": 12
+		},
+		{
+			"sections_id": "260",
+			"countCourse": 154
+		},
+		{
+			"sections_id": "261",
+			"countCourse": 32
+		},
+		{
+			"sections_id": "262",
+			"countCourse": 40
+		},
+		{
+			"sections_id": "263",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "264",
+			"countCourse": 17
+		},
+		{
+			"sections_id": "265",
+			"countCourse": 3
+		},
+		{
+			"sections_id": "270",
+			"countCourse": 37
+		},
+		{
+			"sections_id": "271",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "272",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "273",
+			"countCourse": 14
+		},
+		{
+			"sections_id": "274",
+			"countCourse": 7
+		},
+		{
+			"sections_id": "275",
+			"countCourse": 36
+		},
+		{
+			"sections_id": "276",
+			"countCourse": 3
+		},
+		{
+			"sections_id": "278",
+			"countCourse": 29
+		},
+		{
+			"sections_id": "279",
+			"countCourse": 159
+		},
+		{
+			"sections_id": "280",
+			"countCourse": 47
+		},
+		{
+			"sections_id": "281",
+			"countCourse": 35
+		},
+		{
+			"sections_id": "282",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "284",
+			"countCourse": 6
+		},
+		{
+			"sections_id": "285",
+			"countCourse": 1
+		},
+		{
+			"sections_id": "290",
+			"countCourse": 67
+		},
+		{
+			"sections_id": "291",
+			"countCourse": 61
+		},
+		{
+			"sections_id": "292",
+			"countCourse": 148
+		},
+		{
+			"sections_id": "293",
+			"countCourse": 128
+		},
+		{
+			"sections_id": "294",
+			"countCourse": 127
+		},
+		{
+			"sections_id": "295",
+			"countCourse": 88
+		},
+		{
+			"sections_id": "296",
+			"countCourse": 105
+		},
+		{
+			"sections_id": "298",
+			"countCourse": 75
+		},
+		{
+			"sections_id": "300",
+			"countCourse": 371
+		},
+		{
+			"sections_id": "301",
+			"countCourse": 379
+		},
+		{
+			"sections_id": "302",
+			"countCourse": 360
+		},
+		{
+			"sections_id": "303",
+			"countCourse": 281
+		},
+		{
+			"sections_id": "304",
+			"countCourse": 194
+		},
+		{
+			"sections_id": "305",
+			"countCourse": 161
+		},
+		{
+			"sections_id": "306",
+			"countCourse": 123
+		},
+		{
+			"sections_id": "307",
+			"countCourse": 175
+		},
+		{
+			"sections_id": "308",
+			"countCourse": 49
+		},
+		{
+			"sections_id": "309",
+			"countCourse": 75
+		},
+		{
+			"sections_id": "310",
+			"countCourse": 262
+		},
+		{
+			"sections_id": "311",
+			"countCourse": 204
+		},
+		{
+			"sections_id": "312",
+			"countCourse": 150
+		},
+		{
+			"sections_id": "313",
+			"countCourse": 97
+		},
+		{
+			"sections_id": "314",
+			"countCourse": 228
+		},
+		{
+			"sections_id": "315",
+			"countCourse": 265
+		},
+		{
+			"sections_id": "316",
+			"countCourse": 222
+		},
+		{
+			"sections_id": "317",
+			"countCourse": 132
+		},
+		{
+			"sections_id": "318",
+			"countCourse": 60
+		},
+		{
+			"sections_id": "319",
+			"countCourse": 100
+		},
+		{
+			"sections_id": "320",
+			"countCourse": 201
+		},
+		{
+			"sections_id": "321",
+			"countCourse": 153
+		},
+		{
+			"sections_id": "322",
+			"countCourse": 61
+		},
+		{
+			"sections_id": "323",
+			"countCourse": 84
+		},
+		{
+			"sections_id": "324",
+			"countCourse": 28
+		},
+		{
+			"sections_id": "325",
+			"countCourse": 175
+		},
+		{
+			"sections_id": "326",
+			"countCourse": 126
+		},
+		{
+			"sections_id": "327",
+			"countCourse": 131
+		},
+		{
+			"sections_id": "328",
+			"countCourse": 97
+		},
+		{
+			"sections_id": "329",
+			"countCourse": 165
+		},
+		{
+			"sections_id": "330",
+			"countCourse": 223
+		},
+		{
+			"sections_id": "331",
+			"countCourse": 139
+		},
+		{
+			"sections_id": "332",
+			"countCourse": 64
+		},
+		{
+			"sections_id": "333",
+			"countCourse": 131
+		},
+		{
+			"sections_id": "334",
+			"countCourse": 86
+		},
+		{
+			"sections_id": "335",
+			"countCourse": 231
+		},
+		{
+			"sections_id": "336",
+			"countCourse": 131
+		},
+		{
+			"sections_id": "337",
+			"countCourse": 80
+		},
+		{
+			"sections_id": "338",
+			"countCourse": 39
+		},
+		{
+			"sections_id": "339",
+			"countCourse": 49
+		},
+		{
+			"sections_id": "340",
+			"countCourse": 172
+		},
+		{
+			"sections_id": "341",
+			"countCourse": 98
+		},
+		{
+			"sections_id": "342",
+			"countCourse": 105
+		},
+		{
+			"sections_id": "343",
+			"countCourse": 53
+		},
+		{
+			"sections_id": "344",
+			"countCourse": 77
+		},
+		{
+			"sections_id": "345",
+			"countCourse": 118
+		},
+		{
+			"sections_id": "346",
+			"countCourse": 22
+		},
+		{
+			"sections_id": "347",
+			"countCourse": 21
+		},
+		{
+			"sections_id": "348",
+			"countCourse": 59
+		},
+		{
+			"sections_id": "349",
+			"countCourse": 56
+		},
+		{
+			"sections_id": "350",
+			"countCourse": 154
+		},
+		{
+			"sections_id": "351",
+			"countCourse": 123
+		},
+		{
+			"sections_id": "352",
+			"countCourse": 90
+		},
+		{
+			"sections_id": "353",
+			"countCourse": 186
+		},
+		{
+			"sections_id": "354",
+			"countCourse": 159
+		},
+		{
+			"sections_id": "355",
+			"countCourse": 228
+		},
+		{
+			"sections_id": "356",
+			"countCourse": 95
+		},
+		{
+			"sections_id": "357",
+			"countCourse": 37
+		},
+		{
+			"sections_id": "358",
+			"countCourse": 86
+		},
+		{
+			"sections_id": "359",
+			"countCourse": 46
+		},
+		{
+			"sections_id": "360",
+			"countCourse": 71
+		},
+		{
+			"sections_id": "361",
+			"countCourse": 114
+		},
+		{
+			"sections_id": "362",
+			"countCourse": 253
+		},
+		{
+			"sections_id": "363",
+			"countCourse": 169
+		},
+		{
+			"sections_id": "364",
+			"countCourse": 93
+		},
+		{
+			"sections_id": "365",
+			"countCourse": 172
+		},
+		{
+			"sections_id": "366",
+			"countCourse": 50
+		},
+		{
+			"sections_id": "367",
+			"countCourse": 32
+		},
+		{
+			"sections_id": "368",
+			"countCourse": 30
+		},
+		{
+			"sections_id": "369",
+			"countCourse": 26
+		},
+		{
+			"sections_id": "370",
+			"countCourse": 216
+		},
+		{
+			"sections_id": "371",
+			"countCourse": 161
+		},
+		{
+			"sections_id": "372",
+			"countCourse": 50
+		},
+		{
+			"sections_id": "373",
+			"countCourse": 56
+		},
+		{
+			"sections_id": "374",
+			"countCourse": 102
+		},
+		{
+			"sections_id": "375",
+			"countCourse": 71
+		},
+		{
+			"sections_id": "376",
+			"countCourse": 26
+		},
+		{
+			"sections_id": "377",
+			"countCourse": 68
+		},
+		{
+			"sections_id": "378",
+			"countCourse": 29
+		},
+		{
+			"sections_id": "379",
+			"countCourse": 7
+		},
+		{
+			"sections_id": "380",
+			"countCourse": 74
+		},
+		{
+			"sections_id": "381",
+			"countCourse": 30
+		},
+		{
+			"sections_id": "382",
+			"countCourse": 63
+		},
+		{
+			"sections_id": "383",
+			"countCourse": 4
+		},
+		{
+			"sections_id": "384",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "385",
+			"countCourse": 27
+		},
+		{
+			"sections_id": "386",
+			"countCourse": 33
+		},
+		{
+			"sections_id": "387",
+			"countCourse": 17
+		},
+		{
+			"sections_id": "388",
+			"countCourse": 31
+		},
+		{
+			"sections_id": "389",
+			"countCourse": 30
+		},
+		{
+			"sections_id": "390",
+			"countCourse": 205
+		},
+		{
+			"sections_id": "391",
+			"countCourse": 32
+		},
+		{
+			"sections_id": "392",
+			"countCourse": 25
+		},
+		{
+			"sections_id": "393",
+			"countCourse": 168
+		},
+		{
+			"sections_id": "394",
+			"countCourse": 155
+		},
+		{
+			"sections_id": "395",
+			"countCourse": 73
+		},
+		{
+			"sections_id": "396",
+			"countCourse": 10
+		},
+		{
+			"sections_id": "397",
+			"countCourse": 6
+		},
+		{
+			"sections_id": "398",
+			"countCourse": 59
+		},
+		{
+			"sections_id": "399",
+			"countCourse": 18
+		},
+		{
+			"sections_id": "400",
+			"countCourse": 184
+		},
+		{
+			"sections_id": "401",
+			"countCourse": 224
+		},
+		{
+			"sections_id": "402",
+			"countCourse": 198
+		},
+		{
+			"sections_id": "403",
+			"countCourse": 146
+		},
+		{
+			"sections_id": "404",
+			"countCourse": 133
+		},
+		{
+			"sections_id": "405",
+			"countCourse": 164
+		},
+		{
+			"sections_id": "406",
+			"countCourse": 139
+		},
+		{
+			"sections_id": "407",
+			"countCourse": 95
+		},
+		{
+			"sections_id": "408",
+			"countCourse": 99
+		},
+		{
+			"sections_id": "409",
+			"countCourse": 29
+		},
+		{
+			"sections_id": "410",
+			"countCourse": 138
+		},
+		{
+			"sections_id": "411",
+			"countCourse": 81
+		},
+		{
+			"sections_id": "412",
+			"countCourse": 115
+		},
+		{
+			"sections_id": "413",
+			"countCourse": 40
+		},
+		{
+			"sections_id": "414",
+			"countCourse": 30
+		},
+		{
+			"sections_id": "415",
+			"countCourse": 74
+		},
+		{
+			"sections_id": "416",
+			"countCourse": 97
+		},
+		{
+			"sections_id": "417",
+			"countCourse": 23
+		},
+		{
+			"sections_id": "418",
+			"countCourse": 72
+		},
+		{
+			"sections_id": "419",
+			"countCourse": 46
+		},
+		{
+			"sections_id": "420",
+			"countCourse": 129
+		},
+		{
+			"sections_id": "421",
+			"countCourse": 141
+		},
+		{
+			"sections_id": "422",
+			"countCourse": 73
+		},
+		{
+			"sections_id": "423",
+			"countCourse": 30
+		},
+		{
+			"sections_id": "424",
+			"countCourse": 44
+		},
+		{
+			"sections_id": "425",
+			"countCourse": 117
+		},
+		{
+			"sections_id": "426",
+			"countCourse": 42
+		},
+		{
+			"sections_id": "427",
+			"countCourse": 65
+		},
+		{
+			"sections_id": "428",
+			"countCourse": 35
+		},
+		{
+			"sections_id": "429",
+			"countCourse": 16
+		},
+		{
+			"sections_id": "430",
+			"countCourse": 137
+		},
+		{
+			"sections_id": "431",
+			"countCourse": 94
+		},
+		{
+			"sections_id": "432",
+			"countCourse": 112
+		},
+		{
+			"sections_id": "433",
+			"countCourse": 210
+		},
+		{
+			"sections_id": "434",
+			"countCourse": 67
+		},
+		{
+			"sections_id": "435",
+			"countCourse": 70
+		},
+		{
+			"sections_id": "436",
+			"countCourse": 90
+		},
+		{
+			"sections_id": "437",
+			"countCourse": 92
+		},
+		{
+			"sections_id": "438",
+			"countCourse": 47
+		},
+		{
+			"sections_id": "439",
+			"countCourse": 60
+		},
+		{
+			"sections_id": "440",
+			"countCourse": 111
+		},
+		{
+			"sections_id": "441",
+			"countCourse": 155
+		},
+		{
+			"sections_id": "442",
+			"countCourse": 87
+		},
+		{
+			"sections_id": "443",
+			"countCourse": 70
+		},
+		{
+			"sections_id": "444",
+			"countCourse": 80
+		},
+		{
+			"sections_id": "445",
+			"countCourse": 107
+		},
+		{
+			"sections_id": "446",
+			"countCourse": 57
+		},
+		{
+			"sections_id": "447",
+			"countCourse": 37
+		},
+		{
+			"sections_id": "448",
+			"countCourse": 23
+		},
+		{
+			"sections_id": "449",
+			"countCourse": 142
+		},
+		{
+			"sections_id": "450",
+			"countCourse": 225
+		},
+		{
+			"sections_id": "451",
+			"countCourse": 104
+		},
+		{
+			"sections_id": "452",
+			"countCourse": 126
+		},
+		{
+			"sections_id": "453",
+			"countCourse": 137
+		},
+		{
+			"sections_id": "454",
+			"countCourse": 62
+		},
+		{
+			"sections_id": "455",
+			"countCourse": 185
+		},
+		{
+			"sections_id": "456",
+			"countCourse": 65
+		},
+		{
+			"sections_id": "457",
+			"countCourse": 95
+		},
+		{
+			"sections_id": "458",
+			"countCourse": 52
+		},
+		{
+			"sections_id": "459",
+			"countCourse": 77
+		},
+		{
+			"sections_id": "460",
+			"countCourse": 98
+		},
+		{
+			"sections_id": "461",
+			"countCourse": 110
+		},
+		{
+			"sections_id": "462",
+			"countCourse": 119
+		},
+		{
+			"sections_id": "463",
+			"countCourse": 62
+		},
+		{
+			"sections_id": "464",
+			"countCourse": 78
+		},
+		{
+			"sections_id": "465",
+			"countCourse": 104
+		},
+		{
+			"sections_id": "466",
+			"countCourse": 43
+		},
+		{
+			"sections_id": "467",
+			"countCourse": 67
+		},
+		{
+			"sections_id": "468",
+			"countCourse": 73
+		},
+		{
+			"sections_id": "469",
+			"countCourse": 57
+		},
+		{
+			"sections_id": "470",
+			"countCourse": 53
+		},
+		{
+			"sections_id": "471",
+			"countCourse": 95
+		},
+		{
+			"sections_id": "472",
+			"countCourse": 44
+		},
+		{
+			"sections_id": "473",
+			"countCourse": 105
+		},
+		{
+			"sections_id": "474",
+			"countCourse": 66
+		},
+		{
+			"sections_id": "475",
+			"countCourse": 65
+		},
+		{
+			"sections_id": "476",
+			"countCourse": 23
+		},
+		{
+			"sections_id": "477",
+			"countCourse": 41
+		},
+		{
+			"sections_id": "478",
+			"countCourse": 29
+		},
+		{
+			"sections_id": "479",
+			"countCourse": 38
+		},
+		{
+			"sections_id": "480",
+			"countCourse": 33
+		},
+		{
+			"sections_id": "481",
+			"countCourse": 86
+		},
+		{
+			"sections_id": "482",
+			"countCourse": 55
+		},
+		{
+			"sections_id": "483",
+			"countCourse": 48
+		},
+		{
+			"sections_id": "484",
+			"countCourse": 21
+		},
+		{
+			"sections_id": "485",
+			"countCourse": 53
+		},
+		{
+			"sections_id": "486",
+			"countCourse": 35
+		},
+		{
+			"sections_id": "487",
+			"countCourse": 15
+		},
+		{
+			"sections_id": "488",
+			"countCourse": 17
+		},
+		{
+			"sections_id": "489",
+			"countCourse": 64
+		},
+		{
+			"sections_id": "490",
+			"countCourse": 260
+		},
+		{
+			"sections_id": "491",
+			"countCourse": 137
+		},
+		{
+			"sections_id": "492",
+			"countCourse": 33
+		},
+		{
+			"sections_id": "493",
+			"countCourse": 105
+		},
+		{
+			"sections_id": "494",
+			"countCourse": 21
+		},
+		{
+			"sections_id": "495",
+			"countCourse": 72
+		},
+		{
+			"sections_id": "496",
+			"countCourse": 4
+		},
+		{
+			"sections_id": "497",
+			"countCourse": 62
+		},
+		{
+			"sections_id": "498",
+			"countCourse": 107
+		},
+		{
+			"sections_id": "499",
+			"countCourse": 97
+		},
+		{
+			"sections_id": "500",
+			"countCourse": 391
+		},
+		{
+			"sections_id": "501",
+			"countCourse": 300
+		},
+		{
+			"sections_id": "502",
+			"countCourse": 267
+		},
+		{
+			"sections_id": "503",
+			"countCourse": 178
+		},
+		{
+			"sections_id": "504",
+			"countCourse": 164
+		},
+		{
+			"sections_id": "505",
+			"countCourse": 207
+		},
+		{
+			"sections_id": "506",
+			"countCourse": 86
+		},
+		{
+			"sections_id": "507",
+			"countCourse": 165
+		},
+		{
+			"sections_id": "508",
+			"countCourse": 137
+		},
+		{
+			"sections_id": "509",
+			"countCourse": 82
+		},
+		{
+			"sections_id": "510",
+			"countCourse": 185
+		},
+		{
+			"sections_id": "511",
+			"countCourse": 215
+		},
+		{
+			"sections_id": "512",
+			"countCourse": 134
+		},
+		{
+			"sections_id": "513",
+			"countCourse": 116
+		},
+		{
+			"sections_id": "514",
+			"countCourse": 88
+		},
+		{
+			"sections_id": "515",
+			"countCourse": 93
+		},
+		{
+			"sections_id": "516",
+			"countCourse": 116
+		},
+		{
+			"sections_id": "517",
+			"countCourse": 41
+		},
+		{
+			"sections_id": "518",
+			"countCourse": 53
+		},
+		{
+			"sections_id": "519",
+			"countCourse": 25
+		},
+		{
+			"sections_id": "520",
+			"countCourse": 231
+		},
+		{
+			"sections_id": "521",
+			"countCourse": 131
+		},
+		{
+			"sections_id": "522",
+			"countCourse": 110
+		},
+		{
+			"sections_id": "523",
+			"countCourse": 99
+		},
+		{
+			"sections_id": "524",
+			"countCourse": 85
+		},
+		{
+			"sections_id": "525",
+			"countCourse": 107
+		},
+		{
+			"sections_id": "526",
+			"countCourse": 94
+		},
+		{
+			"sections_id": "527",
+			"countCourse": 90
+		},
+		{
+			"sections_id": "528",
+			"countCourse": 71
+		},
+		{
+			"sections_id": "529",
+			"countCourse": 49
+		},
+		{
+			"sections_id": "530",
+			"countCourse": 143
+		},
+		{
+			"sections_id": "531",
+			"countCourse": 141
+		},
+		{
+			"sections_id": "532",
+			"countCourse": 120
+		},
+		{
+			"sections_id": "533",
+			"countCourse": 70
+		},
+		{
+			"sections_id": "534",
+			"countCourse": 55
+		},
+		{
+			"sections_id": "535",
+			"countCourse": 100
+		},
+		{
+			"sections_id": "536",
+			"countCourse": 31
+		},
+		{
+			"sections_id": "537",
+			"countCourse": 32
+		},
+		{
+			"sections_id": "538",
+			"countCourse": 4
+		},
+		{
+			"sections_id": "539",
+			"countCourse": 19
+		},
+		{
+			"sections_id": "540",
+			"countCourse": 174
+		},
+		{
+			"sections_id": "541",
+			"countCourse": 127
+		},
+		{
+			"sections_id": "542",
+			"countCourse": 40
+		},
+		{
+			"sections_id": "543",
+			"countCourse": 52
+		},
+		{
+			"sections_id": "544",
+			"countCourse": 82
+		},
+		{
+			"sections_id": "545",
+			"countCourse": 92
+		},
+		{
+			"sections_id": "546",
+			"countCourse": 25
+		},
+		{
+			"sections_id": "547",
+			"countCourse": 36
+		},
+		{
+			"sections_id": "548",
+			"countCourse": 48
+		},
+		{
+			"sections_id": "549",
+			"countCourse": 162
+		},
+		{
+			"sections_id": "550",
+			"countCourse": 198
+		},
+		{
+			"sections_id": "551",
+			"countCourse": 57
+		},
+		{
+			"sections_id": "552",
+			"countCourse": 44
+		},
+		{
+			"sections_id": "553",
+			"countCourse": 78
+		},
+		{
+			"sections_id": "554",
+			"countCourse": 71
+		},
+		{
+			"sections_id": "555",
+			"countCourse": 48
+		},
+		{
+			"sections_id": "556",
+			"countCourse": 44
+		},
+		{
+			"sections_id": "557",
+			"countCourse": 58
+		},
+		{
+			"sections_id": "558",
+			"countCourse": 12
+		},
+		{
+			"sections_id": "559",
+			"countCourse": 27
+		},
+		{
+			"sections_id": "560",
+			"countCourse": 77
+		},
+		{
+			"sections_id": "561",
+			"countCourse": 70
+		},
+		{
+			"sections_id": "562",
+			"countCourse": 117
+		},
+		{
+			"sections_id": "563",
+			"countCourse": 68
+		},
+		{
+			"sections_id": "564",
+			"countCourse": 84
+		},
+		{
+			"sections_id": "565",
+			"countCourse": 44
+		},
+		{
+			"sections_id": "566",
+			"countCourse": 46
+		},
+		{
+			"sections_id": "567",
+			"countCourse": 20
+		},
+		{
+			"sections_id": "568",
+			"countCourse": 32
+		},
+		{
+			"sections_id": "569",
+			"countCourse": 40
+		},
+		{
+			"sections_id": "570",
+			"countCourse": 107
+		},
+		{
+			"sections_id": "571",
+			"countCourse": 42
+		},
+		{
+			"sections_id": "572",
+			"countCourse": 29
+		},
+		{
+			"sections_id": "573",
+			"countCourse": 40
+		},
+		{
+			"sections_id": "574",
+			"countCourse": 49
+		},
+		{
+			"sections_id": "575",
+			"countCourse": 54
+		},
+		{
+			"sections_id": "576",
+			"countCourse": 23
+		},
+		{
+			"sections_id": "577",
+			"countCourse": 41
+		},
+		{
+			"sections_id": "578",
+			"countCourse": 23
+		},
+		{
+			"sections_id": "579",
+			"countCourse": 14
+		},
+		{
+			"sections_id": "580",
+			"countCourse": 50
+		},
+		{
+			"sections_id": "581",
+			"countCourse": 64
+		},
+		{
+			"sections_id": "582",
+			"countCourse": 56
+		},
+		{
+			"sections_id": "583",
+			"countCourse": 26
+		},
+		{
+			"sections_id": "584",
+			"countCourse": 42
+		},
+		{
+			"sections_id": "585",
+			"countCourse": 32
+		},
+		{
+			"sections_id": "586",
+			"countCourse": 52
+		},
+		{
+			"sections_id": "587",
+			"countCourse": 35
+		},
+		{
+			"sections_id": "588",
+			"countCourse": 11
+		},
+		{
+			"sections_id": "589",
+			"countCourse": 31
+		},
+		{
+			"sections_id": "590",
+			"countCourse": 18
+		},
+		{
+			"sections_id": "591",
+			"countCourse": 34
+		},
+		{
+			"sections_id": "592",
+			"countCourse": 60
+		},
+		{
+			"sections_id": "593",
+			"countCourse": 16
+		},
+		{
+			"sections_id": "594",
+			"countCourse": 43
+		},
+		{
+			"sections_id": "595",
+			"countCourse": 91
+		},
+		{
+			"sections_id": "596",
+			"countCourse": 59
+		},
+		{
+			"sections_id": "597",
+			"countCourse": 63
+		},
+		{
+			"sections_id": "598",
+			"countCourse": 75
+		},
+		{
+			"sections_id": "599",
+			"countCourse": 165
+		},
+		{
+			"sections_id": "600",
+			"countCourse": 10
+		},
+		{
+			"sections_id": "601",
+			"countCourse": 26
+		},
+		{
+			"sections_id": "602",
+			"countCourse": 18
+		},
+		{
+			"sections_id": "603",
+			"countCourse": 24
+		},
+		{
+			"sections_id": "606",
+			"countCourse": 18
+		},
+		{
+			"sections_id": "607",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "620",
+			"countCourse": 1
+		},
+		{
+			"sections_id": "621",
+			"countCourse": 5
+		},
+		{
+			"sections_id": "626",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "627",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "628",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "632",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "634",
+			"countCourse": 3
+		},
+		{
+			"sections_id": "635",
+			"countCourse": 18
+		},
+		{
+			"sections_id": "640",
+			"countCourse": 13
+		},
+		{
+			"sections_id": "654",
+			"countCourse": 4
+		},
+		{
+			"sections_id": "657",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "660",
+			"countCourse": 6
+		},
+		{
+			"sections_id": "662",
+			"countCourse": 5
+		},
+		{
+			"sections_id": "671",
+			"countCourse": 8
+		},
+		{
+			"sections_id": "672",
+			"countCourse": 5
+		},
+		{
+			"sections_id": "682",
+			"countCourse": 4
+		},
+		{
+			"sections_id": "683",
+			"countCourse": 4
+		},
+		{
+			"sections_id": "684",
+			"countCourse": 3
+		},
+		{
+			"sections_id": "693",
+			"countCourse": 9
+		},
+		{
+			"sections_id": "695",
+			"countCourse": 5
+		},
+		{
+			"sections_id": "698",
+			"countCourse": 28
+		},
+		{
+			"sections_id": "699",
+			"countCourse": 5
+		},
+		{
+			"sections_id": "721",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "722",
+			"countCourse": 2
+		},
+		{
+			"sections_id": "724",
+			"countCourse": 2
+		}
+	]
+}
+

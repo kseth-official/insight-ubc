@@ -1,0 +1,39 @@
+{
+	"title": "group uses a invalid key",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_year": 2015
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_title",
+				"sections_year",
+				"overallAvg"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"sections_year",
+					"sections_title"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_carrot",
+				"sections_title"
+			],
+			"APPLY": [
+				{
+					"overallAvg": {
+						"MAX": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

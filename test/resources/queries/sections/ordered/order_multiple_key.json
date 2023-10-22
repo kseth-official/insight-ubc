@@ -1,0 +1,3096 @@
+{
+	"title": "In sections dataset sections grouped by Year and Fail, find all entries; show Year, Fail and countCourse, where countCourse is the COUNT of Department; sort in descending order by Year and Fail.",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_year",
+				"sections_fail",
+				"countCourse"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"sections_year",
+					"sections_fail"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_year",
+				"sections_fail"
+			],
+			"APPLY": [
+				{
+					"countCourse": {
+						"COUNT": "sections_dept"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_year": 2016,
+			"sections_fail": 58,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 48,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 42,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 38,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 35,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 34,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 30,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 28,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 26,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 24,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 23,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 22,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 21,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 20,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 19,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 18,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 17,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 16,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 15,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 13,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 12,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 11,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 10,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 9,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 8,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 7,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 6,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 5,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 4,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 3,
+			"countCourse": 20
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 2,
+			"countCourse": 28
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 1,
+			"countCourse": 42
+		},
+		{
+			"sections_year": 2016,
+			"sections_fail": 0,
+			"countCourse": 101
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 95,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 64,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 60,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 59,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 56,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 50,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 46,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 44,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 42,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 40,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 39,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 37,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 36,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 35,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 34,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 33,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 32,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 31,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 30,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 29,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 28,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 27,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 26,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 25,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 24,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 23,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 22,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 21,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 20,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 19,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 18,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 17,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 16,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 15,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 14,
+			"countCourse": 14
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 13,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 12,
+			"countCourse": 13
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 11,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 10,
+			"countCourse": 18
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 9,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 8,
+			"countCourse": 26
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 7,
+			"countCourse": 30
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 6,
+			"countCourse": 34
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 5,
+			"countCourse": 39
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 4,
+			"countCourse": 45
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 3,
+			"countCourse": 58
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 2,
+			"countCourse": 74
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 1,
+			"countCourse": 105
+		},
+		{
+			"sections_year": 2015,
+			"sections_fail": 0,
+			"countCourse": 186
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 72,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 57,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 51,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 50,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 40,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 38,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 35,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 34,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 33,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 32,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 31,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 30,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 29,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 28,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 27,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 26,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 25,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 24,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 23,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 22,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 21,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 20,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 19,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 18,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 17,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 16,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 15,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 14,
+			"countCourse": 11
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 13,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 12,
+			"countCourse": 12
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 11,
+			"countCourse": 19
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 10,
+			"countCourse": 14
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 9,
+			"countCourse": 18
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 8,
+			"countCourse": 22
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 7,
+			"countCourse": 24
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 6,
+			"countCourse": 27
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 5,
+			"countCourse": 40
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 4,
+			"countCourse": 46
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 3,
+			"countCourse": 56
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 2,
+			"countCourse": 72
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 1,
+			"countCourse": 109
+		},
+		{
+			"sections_year": 2014,
+			"sections_fail": 0,
+			"countCourse": 165
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 74,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 59,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 53,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 51,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 50,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 47,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 46,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 44,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 42,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 38,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 37,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 36,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 35,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 33,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 32,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 31,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 30,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 29,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 28,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 27,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 26,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 25,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 24,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 23,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 22,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 21,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 20,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 19,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 18,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 17,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 16,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 15,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 14,
+			"countCourse": 14
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 13,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 12,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 11,
+			"countCourse": 11
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 10,
+			"countCourse": 22
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 9,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 8,
+			"countCourse": 21
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 7,
+			"countCourse": 24
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 6,
+			"countCourse": 31
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 5,
+			"countCourse": 33
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 4,
+			"countCourse": 41
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 3,
+			"countCourse": 48
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 2,
+			"countCourse": 68
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 1,
+			"countCourse": 99
+		},
+		{
+			"sections_year": 2013,
+			"sections_fail": 0,
+			"countCourse": 160
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 122,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 67,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 57,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 55,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 48,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 47,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 43,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 40,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 38,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 37,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 36,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 35,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 33,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 32,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 31,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 30,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 29,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 28,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 27,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 26,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 25,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 24,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 23,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 22,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 21,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 20,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 19,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 18,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 17,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 16,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 15,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 14,
+			"countCourse": 14
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 13,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 12,
+			"countCourse": 18
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 11,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 10,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 9,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 8,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 7,
+			"countCourse": 23
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 6,
+			"countCourse": 28
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 5,
+			"countCourse": 29
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 4,
+			"countCourse": 42
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 3,
+			"countCourse": 45
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 2,
+			"countCourse": 58
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 1,
+			"countCourse": 93
+		},
+		{
+			"sections_year": 2012,
+			"sections_fail": 0,
+			"countCourse": 150
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 66,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 57,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 51,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 49,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 48,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 44,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 43,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 41,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 39,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 38,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 35,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 34,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 32,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 31,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 30,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 29,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 28,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 27,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 26,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 25,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 24,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 23,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 22,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 21,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 20,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 19,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 18,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 17,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 16,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 15,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 14,
+			"countCourse": 12
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 13,
+			"countCourse": 13
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 12,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 11,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 10,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 9,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 8,
+			"countCourse": 19
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 7,
+			"countCourse": 23
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 6,
+			"countCourse": 27
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 5,
+			"countCourse": 28
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 4,
+			"countCourse": 40
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 3,
+			"countCourse": 43
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 2,
+			"countCourse": 60
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 1,
+			"countCourse": 90
+		},
+		{
+			"sections_year": 2011,
+			"sections_fail": 0,
+			"countCourse": 149
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 78,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 59,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 52,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 48,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 47,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 45,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 44,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 43,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 42,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 41,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 39,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 36,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 35,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 34,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 33,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 32,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 30,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 29,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 28,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 27,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 26,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 25,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 24,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 23,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 22,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 21,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 20,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 19,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 18,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 17,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 16,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 15,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 14,
+			"countCourse": 11
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 13,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 12,
+			"countCourse": 13
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 11,
+			"countCourse": 14
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 10,
+			"countCourse": 12
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 9,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 8,
+			"countCourse": 20
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 7,
+			"countCourse": 19
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 6,
+			"countCourse": 31
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 5,
+			"countCourse": 31
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 4,
+			"countCourse": 39
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 3,
+			"countCourse": 47
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 2,
+			"countCourse": 58
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 1,
+			"countCourse": 80
+		},
+		{
+			"sections_year": 2010,
+			"sections_fail": 0,
+			"countCourse": 140
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 106,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 96,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 60,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 52,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 48,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 46,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 45,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 42,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 41,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 40,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 39,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 38,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 36,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 35,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 34,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 33,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 32,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 31,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 30,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 29,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 28,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 27,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 26,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 25,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 24,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 23,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 22,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 21,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 20,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 19,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 18,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 17,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 16,
+			"countCourse": 11
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 15,
+			"countCourse": 13
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 14,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 13,
+			"countCourse": 13
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 12,
+			"countCourse": 12
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 11,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 10,
+			"countCourse": 11
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 9,
+			"countCourse": 14
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 8,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 7,
+			"countCourse": 22
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 6,
+			"countCourse": 26
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 5,
+			"countCourse": 31
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 4,
+			"countCourse": 36
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 3,
+			"countCourse": 43
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 2,
+			"countCourse": 56
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 1,
+			"countCourse": 80
+		},
+		{
+			"sections_year": 2009,
+			"sections_fail": 0,
+			"countCourse": 124
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 128,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 75,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 61,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 59,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 44,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 41,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 39,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 38,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 37,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 36,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 32,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 31,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 30,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 29,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 28,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 27,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 26,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 25,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 24,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 23,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 22,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 21,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 20,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 19,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 18,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 17,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 16,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 15,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 14,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 13,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 12,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 11,
+			"countCourse": 11
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 10,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 9,
+			"countCourse": 13
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 8,
+			"countCourse": 12
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 7,
+			"countCourse": 21
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 6,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 5,
+			"countCourse": 24
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 4,
+			"countCourse": 32
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 3,
+			"countCourse": 37
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 2,
+			"countCourse": 51
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 1,
+			"countCourse": 77
+		},
+		{
+			"sections_year": 2008,
+			"sections_fail": 0,
+			"countCourse": 124
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 196,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 61,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 54,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 48,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 41,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 40,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 37,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 35,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 33,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 32,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 31,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 30,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 29,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 26,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 25,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 24,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 23,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 22,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 21,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 20,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 19,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 18,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 17,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 16,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 15,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 14,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 13,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 12,
+			"countCourse": 14
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 11,
+			"countCourse": 10
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 10,
+			"countCourse": 12
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 9,
+			"countCourse": 15
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 8,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 7,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 6,
+			"countCourse": 18
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 5,
+			"countCourse": 23
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 4,
+			"countCourse": 22
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 3,
+			"countCourse": 36
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 2,
+			"countCourse": 44
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 1,
+			"countCourse": 58
+		},
+		{
+			"sections_year": 2007,
+			"sections_fail": 0,
+			"countCourse": 96
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 287,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 266,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 264,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 260,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 251,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 250,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 235,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 230,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 226,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 222,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 221,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 213,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 205,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 204,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 203,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 193,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 192,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 190,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 188,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 187,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 186,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 184,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 181,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 180,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 177,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 175,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 172,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 171,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 170,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 169,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 168,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 166,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 162,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 157,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 150,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 149,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 147,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 146,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 145,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 144,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 143,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 142,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 141,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 137,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 136,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 135,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 134,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 133,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 132,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 131,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 129,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 126,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 125,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 123,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 122,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 121,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 120,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 119,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 118,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 116,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 115,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 114,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 113,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 112,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 111,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 110,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 109,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 108,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 107,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 106,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 103,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 102,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 101,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 100,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 99,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 98,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 97,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 96,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 95,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 94,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 93,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 91,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 90,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 88,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 87,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 86,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 85,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 84,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 83,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 82,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 81,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 80,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 79,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 78,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 77,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 76,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 75,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 73,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 72,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 71,
+			"countCourse": 1
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 70,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 69,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 68,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 67,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 66,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 65,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 64,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 63,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 62,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 61,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 60,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 59,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 58,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 57,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 56,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 55,
+			"countCourse": 2
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 54,
+			"countCourse": 3
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 53,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 52,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 51,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 50,
+			"countCourse": 4
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 49,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 48,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 47,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 46,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 45,
+			"countCourse": 5
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 44,
+			"countCourse": 8
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 43,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 42,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 41,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 40,
+			"countCourse": 6
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 39,
+			"countCourse": 7
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 38,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 37,
+			"countCourse": 11
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 36,
+			"countCourse": 11
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 35,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 34,
+			"countCourse": 13
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 33,
+			"countCourse": 15
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 32,
+			"countCourse": 12
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 31,
+			"countCourse": 13
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 30,
+			"countCourse": 9
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 29,
+			"countCourse": 14
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 28,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 27,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 26,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 25,
+			"countCourse": 19
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 24,
+			"countCourse": 20
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 23,
+			"countCourse": 17
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 22,
+			"countCourse": 16
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 21,
+			"countCourse": 19
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 20,
+			"countCourse": 24
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 19,
+			"countCourse": 22
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 18,
+			"countCourse": 23
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 17,
+			"countCourse": 21
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 16,
+			"countCourse": 30
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 15,
+			"countCourse": 27
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 14,
+			"countCourse": 29
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 13,
+			"countCourse": 29
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 12,
+			"countCourse": 35
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 11,
+			"countCourse": 35
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 10,
+			"countCourse": 38
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 9,
+			"countCourse": 44
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 8,
+			"countCourse": 52
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 7,
+			"countCourse": 53
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 6,
+			"countCourse": 55
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 5,
+			"countCourse": 63
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 4,
+			"countCourse": 69
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 3,
+			"countCourse": 91
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 2,
+			"countCourse": 108
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 1,
+			"countCourse": 148
+		},
+		{
+			"sections_year": 1900,
+			"sections_fail": 0,
+			"countCourse": 187
+		}
+	]
+}

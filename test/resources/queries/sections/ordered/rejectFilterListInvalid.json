@@ -1,0 +1,41 @@
+{
+  "title": "Reject if filter list is INVALID",
+  "input": {
+   "WHERE":{
+      "AND":[
+         {
+            "AND":[
+               {
+                  "GT":{
+                     "ubc_avg":90
+                  }
+               },
+               {
+                  "IS":{
+                     "ubc_dept":"adhe"
+                  }
+               }
+            ]
+         },
+         {
+            "EQ":{
+               "ubc_avg":95
+            }
+         }
+      ],
+      "HELLOWORLD":{
+            "ubc_avg":97
+      }
+   },
+   "OPTIONS":{
+      "COLUMNS":[
+         "ubc_dept",
+         "ubc_id",
+         "ubc_avg"
+      ],
+      "ORDER":"ubc_avg"
+   }
+},
+  "errorExpected": true,
+  "expected": "InsightError"
+}

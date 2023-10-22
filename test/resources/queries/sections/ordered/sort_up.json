@@ -1,0 +1,78 @@
+{
+	"title": "c2 sort_up",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_year",
+				"overallAvg"
+			],
+			"ORDER": {
+				"dir": "UP",
+				"keys": [
+					"sections_year"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_year"
+			],
+			"APPLY": [
+				{
+					"overallAvg": {
+						"MAX": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected":  [
+			{
+				"sections_year": 1900,
+				"overallAvg": 99.78
+			},
+			{
+				"sections_year": 2007,
+				"overallAvg": 97.67
+			},
+			{
+				"sections_year": 2008,
+				"overallAvg": 96.94
+			},
+			{
+				"sections_year": 2009,
+				"overallAvg": 99.78
+			},
+			{
+				"sections_year": 2010,
+				"overallAvg": 98.58
+			},
+			{
+				"sections_year": 2011,
+				"overallAvg": 98.71
+			},
+			{
+				"sections_year": 2012,
+				"overallAvg": 99.19
+			},
+			{
+				"sections_year": 2013,
+				"overallAvg": 98.5
+			},
+			{
+				"sections_year": 2014,
+				"overallAvg": 98.8
+			},
+			{
+				"sections_year": 2015,
+				"overallAvg": 98.98
+			},
+			{
+				"sections_year": 2016,
+				"overallAvg": 97.25
+			}
+		]
+	}
+

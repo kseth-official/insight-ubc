@@ -1,0 +1,20 @@
+{
+  "title": "Reject if mkey underscore is not followed by avg pass fail audit year",
+  "input": {
+   "WHERE":{
+      "EQ":{
+         "ubc__failure  ":95
+      }
+   },
+   "OPTIONS":{
+      "COLUMNS":[
+         "ubc_dept",
+         "ubc_id",
+         "ubc_avg"
+      ],
+      "ORDER":"ubc_avg"
+   }
+},
+  "errorExpected": true,
+  "expected": "InsightError"
+}

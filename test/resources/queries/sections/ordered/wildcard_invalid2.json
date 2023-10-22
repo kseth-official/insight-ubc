@@ -1,0 +1,21 @@
+{
+  "title": "wildcard_bad2",
+  "input": {
+      "WHERE":{
+
+         "AND" :[{"IS": {"tiny_dept": "ts**"}}]
+  
+        },
+  
+      "OPTIONS":{
+  
+         "COLUMNS":[
+  
+            "tiny_dept"  
+         ]
+  
+      }
+    },
+  "errorExpected": true,
+  "expected": "InsightError"
+}

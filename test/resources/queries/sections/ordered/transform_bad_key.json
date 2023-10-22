@@ -1,0 +1,34 @@
+{
+	"title": "In sections dataset sections grouped by Department and Average, find all entries; show Department, Average and countCourse, where countCourse is the COUNT of Pass; sort in descending order by Department.",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_avg",
+				"countCourse"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"sections_dept"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"section_dept",
+				"sections_avg"
+			],
+			"APPLY": [
+				{
+					"countCourse": {
+						"COUNT": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

@@ -1,0 +1,979 @@
+{
+	"title": "In sections dataset sections grouped by Department, find all entries; show Department, countCourse and countFail, where countCourse is the COUNT of Pass and countFail is the COUNT of Fail; sort in ascending order by Department.",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"countCourse",
+				"countFail"
+			],
+			"ORDER": "sections_dept"
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"countCourse": {
+						"COUNT": "sections_pass"
+					}
+				},
+				{
+					"countFail": {
+						"COUNT": "sections_fail"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"countCourse": 2,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "adhe",
+			"countCourse": 60,
+			"countFail": 6
+		},
+		{
+			"sections_dept": "anat",
+			"countCourse": 9,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "anth",
+			"countCourse": 83,
+			"countFail": 8
+		},
+		{
+			"sections_dept": "apbi",
+			"countCourse": 68,
+			"countFail": 17
+		},
+		{
+			"sections_dept": "appp",
+			"countCourse": 4,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "apsc",
+			"countCourse": 175,
+			"countFail": 49
+		},
+		{
+			"sections_dept": "arbc",
+			"countCourse": 8,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "arch",
+			"countCourse": 58,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "arcl",
+			"countCourse": 22,
+			"countFail": 8
+		},
+		{
+			"sections_dept": "arst",
+			"countCourse": 30,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "arth",
+			"countCourse": 91,
+			"countFail": 10
+		},
+		{
+			"sections_dept": "asia",
+			"countCourse": 122,
+			"countFail": 17
+		},
+		{
+			"sections_dept": "asic",
+			"countCourse": 9,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "astr",
+			"countCourse": 72,
+			"countFail": 14
+		},
+		{
+			"sections_dept": "astu",
+			"countCourse": 26,
+			"countFail": 9
+		},
+		{
+			"sections_dept": "atsc",
+			"countCourse": 23,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "audi",
+			"countCourse": 45,
+			"countFail": 8
+		},
+		{
+			"sections_dept": "ba",
+			"countCourse": 66,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "baac",
+			"countCourse": 64,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "babs",
+			"countCourse": 24,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "baen",
+			"countCourse": 35,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "bafi",
+			"countCourse": 86,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "bahr",
+			"countCourse": 72,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "bait",
+			"countCourse": 43,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "bala",
+			"countCourse": 8,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "bama",
+			"countCourse": 68,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "bams",
+			"countCourse": 35,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "bapa",
+			"countCourse": 22,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "basc",
+			"countCourse": 49,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "basm",
+			"countCourse": 62,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "baul",
+			"countCourse": 8,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "bioc",
+			"countCourse": 103,
+			"countFail": 29
+		},
+		{
+			"sections_dept": "biof",
+			"countCourse": 10,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "biol",
+			"countCourse": 370,
+			"countFail": 77
+		},
+		{
+			"sections_dept": "bmeg",
+			"countCourse": 28,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "bota",
+			"countCourse": 11,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "busi",
+			"countCourse": 227,
+			"countFail": 57
+		},
+		{
+			"sections_dept": "caps",
+			"countCourse": 38,
+			"countFail": 15
+		},
+		{
+			"sections_dept": "ccst",
+			"countCourse": 12,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "ceen",
+			"countCourse": 21,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "cell",
+			"countCourse": 14,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "cens",
+			"countCourse": 43,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "chbe",
+			"countCourse": 134,
+			"countFail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"countCourse": 282,
+			"countFail": 87
+		},
+		{
+			"sections_dept": "chil",
+			"countCourse": 8,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "chin",
+			"countCourse": 121,
+			"countFail": 8
+		},
+		{
+			"sections_dept": "cics",
+			"countCourse": 8,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "civl",
+			"countCourse": 187,
+			"countFail": 20
+		},
+		{
+			"sections_dept": "clch",
+			"countCourse": 6,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "clst",
+			"countCourse": 121,
+			"countFail": 29
+		},
+		{
+			"sections_dept": "cnps",
+			"countCourse": 114,
+			"countFail": 7
+		},
+		{
+			"sections_dept": "cnrs",
+			"countCourse": 12,
+			"countFail": 5
+		},
+		{
+			"sections_dept": "cnto",
+			"countCourse": 5,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "coec",
+			"countCourse": 9,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "cogs",
+			"countCourse": 71,
+			"countFail": 10
+		},
+		{
+			"sections_dept": "cohr",
+			"countCourse": 29,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "comm",
+			"countCourse": 373,
+			"countFail": 49
+		},
+		{
+			"sections_dept": "cons",
+			"countCourse": 74,
+			"countFail": 12
+		},
+		{
+			"sections_dept": "cpen",
+			"countCourse": 27,
+			"countFail": 8
+		},
+		{
+			"sections_dept": "cpsc",
+			"countCourse": 234,
+			"countFail": 51
+		},
+		{
+			"sections_dept": "crwr",
+			"countCourse": 112,
+			"countFail": 17
+		},
+		{
+			"sections_dept": "dani",
+			"countCourse": 9,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "dent",
+			"countCourse": 45,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "dhyg",
+			"countCourse": 50,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "eced",
+			"countCourse": 33,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "econ",
+			"countCourse": 326,
+			"countFail": 58
+		},
+		{
+			"sections_dept": "edcp",
+			"countCourse": 44,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "edst",
+			"countCourse": 42,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "educ",
+			"countCourse": 49,
+			"countFail": 6
+		},
+		{
+			"sections_dept": "eece",
+			"countCourse": 33,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "elec",
+			"countCourse": 66,
+			"countFail": 20
+		},
+		{
+			"sections_dept": "ends",
+			"countCourse": 25,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "engl",
+			"countCourse": 223,
+			"countFail": 35
+		},
+		{
+			"sections_dept": "enph",
+			"countCourse": 26,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "envr",
+			"countCourse": 34,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "eosc",
+			"countCourse": 291,
+			"countFail": 41
+		},
+		{
+			"sections_dept": "epse",
+			"countCourse": 76,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "etec",
+			"countCourse": 70,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "fhis",
+			"countCourse": 2,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "fipr",
+			"countCourse": 37,
+			"countFail": 5
+		},
+		{
+			"sections_dept": "fish",
+			"countCourse": 8,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "fist",
+			"countCourse": 74,
+			"countFail": 13
+		},
+		{
+			"sections_dept": "fmst",
+			"countCourse": 124,
+			"countFail": 23
+		},
+		{
+			"sections_dept": "fnel",
+			"countCourse": 8,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "fnh",
+			"countCourse": 199,
+			"countFail": 16
+		},
+		{
+			"sections_dept": "fnis",
+			"countCourse": 12,
+			"countFail": 6
+		},
+		{
+			"sections_dept": "food",
+			"countCourse": 22,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "fopr",
+			"countCourse": 36,
+			"countFail": 6
+		},
+		{
+			"sections_dept": "fre",
+			"countCourse": 59,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "fren",
+			"countCourse": 118,
+			"countFail": 24
+		},
+		{
+			"sections_dept": "frst",
+			"countCourse": 134,
+			"countFail": 21
+		},
+		{
+			"sections_dept": "gbpr",
+			"countCourse": 2,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "geob",
+			"countCourse": 123,
+			"countFail": 35
+		},
+		{
+			"sections_dept": "geog",
+			"countCourse": 155,
+			"countFail": 29
+		},
+		{
+			"sections_dept": "germ",
+			"countCourse": 115,
+			"countFail": 14
+		},
+		{
+			"sections_dept": "gpp",
+			"countCourse": 7,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "grek",
+			"countCourse": 11,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "grsj",
+			"countCourse": 60,
+			"countFail": 8
+		},
+		{
+			"sections_dept": "gsat",
+			"countCourse": 9,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "hebr",
+			"countCourse": 7,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "hgse",
+			"countCourse": 6,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "hinu",
+			"countCourse": 8,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "hist",
+			"countCourse": 150,
+			"countFail": 20
+		},
+		{
+			"sections_dept": "hunu",
+			"countCourse": 8,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "iar",
+			"countCourse": 4,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "igen",
+			"countCourse": 19,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "info",
+			"countCourse": 1,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "isci",
+			"countCourse": 22,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "ital",
+			"countCourse": 62,
+			"countFail": 14
+		},
+		{
+			"sections_dept": "itst",
+			"countCourse": 24,
+			"countFail": 5
+		},
+		{
+			"sections_dept": "iwme",
+			"countCourse": 1,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "japn",
+			"countCourse": 87,
+			"countFail": 19
+		},
+		{
+			"sections_dept": "jrnl",
+			"countCourse": 18,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "kin",
+			"countCourse": 162,
+			"countFail": 16
+		},
+		{
+			"sections_dept": "korn",
+			"countCourse": 34,
+			"countFail": 7
+		},
+		{
+			"sections_dept": "lais",
+			"countCourse": 2,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "larc",
+			"countCourse": 31,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "laso",
+			"countCourse": 6,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "last",
+			"countCourse": 15,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "latn",
+			"countCourse": 27,
+			"countFail": 10
+		},
+		{
+			"sections_dept": "law",
+			"countCourse": 115,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "lfs",
+			"countCourse": 82,
+			"countFail": 10
+		},
+		{
+			"sections_dept": "libe",
+			"countCourse": 33,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "libr",
+			"countCourse": 64,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "ling",
+			"countCourse": 129,
+			"countFail": 20
+		},
+		{
+			"sections_dept": "lled",
+			"countCourse": 68,
+			"countFail": 13
+		},
+		{
+			"sections_dept": "math",
+			"countCourse": 353,
+			"countFail": 113
+		},
+		{
+			"sections_dept": "mdvl",
+			"countCourse": 9,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "mech",
+			"countCourse": 166,
+			"countFail": 33
+		},
+		{
+			"sections_dept": "medg",
+			"countCourse": 30,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "medi",
+			"countCourse": 24,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "micb",
+			"countCourse": 150,
+			"countFail": 31
+		},
+		{
+			"sections_dept": "midw",
+			"countCourse": 16,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "mine",
+			"countCourse": 87,
+			"countFail": 7
+		},
+		{
+			"sections_dept": "mrne",
+			"countCourse": 4,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "mtrl",
+			"countCourse": 71,
+			"countFail": 12
+		},
+		{
+			"sections_dept": "musc",
+			"countCourse": 90,
+			"countFail": 15
+		},
+		{
+			"sections_dept": "name",
+			"countCourse": 6,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "nest",
+			"countCourse": 33,
+			"countFail": 7
+		},
+		{
+			"sections_dept": "nrsc",
+			"countCourse": 23,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "nurs",
+			"countCourse": 72,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "obst",
+			"countCourse": 12,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "onco",
+			"countCourse": 7,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "path",
+			"countCourse": 40,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "pcth",
+			"countCourse": 38,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "pers",
+			"countCourse": 14,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "phar",
+			"countCourse": 100,
+			"countFail": 5
+		},
+		{
+			"sections_dept": "phil",
+			"countCourse": 156,
+			"countFail": 37
+		},
+		{
+			"sections_dept": "phrm",
+			"countCourse": 5,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "phth",
+			"countCourse": 9,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "phys",
+			"countCourse": 243,
+			"countFail": 71
+		},
+		{
+			"sections_dept": "plan",
+			"countCourse": 29,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "poli",
+			"countCourse": 192,
+			"countFail": 32
+		},
+		{
+			"sections_dept": "pols",
+			"countCourse": 10,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "port",
+			"countCourse": 15,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "psyc",
+			"countCourse": 358,
+			"countFail": 71
+		},
+		{
+			"sections_dept": "punj",
+			"countCourse": 26,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "relg",
+			"countCourse": 37,
+			"countFail": 7
+		},
+		{
+			"sections_dept": "rgla",
+			"countCourse": 6,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "rhsc",
+			"countCourse": 38,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "rmes",
+			"countCourse": 23,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "rmst",
+			"countCourse": 8,
+			"countFail": 5
+		},
+		{
+			"sections_dept": "rsot",
+			"countCourse": 11,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "russ",
+			"countCourse": 42,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "sans",
+			"countCourse": 5,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "scan",
+			"countCourse": 15,
+			"countFail": 4
+		},
+		{
+			"sections_dept": "scie",
+			"countCourse": 29,
+			"countFail": 10
+		},
+		{
+			"sections_dept": "soci",
+			"countCourse": 115,
+			"countFail": 12
+		},
+		{
+			"sections_dept": "soil",
+			"countCourse": 10,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "sowk",
+			"countCourse": 60,
+			"countFail": 5
+		},
+		{
+			"sections_dept": "span",
+			"countCourse": 98,
+			"countFail": 24
+		},
+		{
+			"sections_dept": "spha",
+			"countCourse": 21,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "spph",
+			"countCourse": 75,
+			"countFail": 3
+		},
+		{
+			"sections_dept": "stat",
+			"countCourse": 161,
+			"countFail": 29
+		},
+		{
+			"sections_dept": "sts",
+			"countCourse": 4,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "surg",
+			"countCourse": 12,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "swed",
+			"countCourse": 12,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "test",
+			"countCourse": 1,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "thtr",
+			"countCourse": 61,
+			"countFail": 10
+		},
+		{
+			"sections_dept": "udes",
+			"countCourse": 3,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "ufor",
+			"countCourse": 3,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "urst",
+			"countCourse": 12,
+			"countFail": 2
+		},
+		{
+			"sections_dept": "ursy",
+			"countCourse": 2,
+			"countFail": 1
+		},
+		{
+			"sections_dept": "vant",
+			"countCourse": 11,
+			"countFail": 6
+		},
+		{
+			"sections_dept": "visa",
+			"countCourse": 116,
+			"countFail": 18
+		},
+		{
+			"sections_dept": "wood",
+			"countCourse": 60,
+			"countFail": 7
+		},
+		{
+			"sections_dept": "wrds",
+			"countCourse": 18,
+			"countFail": 8
+		},
+		{
+			"sections_dept": "zool",
+			"countCourse": 11,
+			"countFail": 1
+		}
+	]
+}

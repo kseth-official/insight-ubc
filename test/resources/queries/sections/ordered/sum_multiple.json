@@ -1,0 +1,979 @@
+{
+	"title": "In sections dataset sections grouped by Department, find all entries; show Department, countCourse and sumCourse, where countCourse is the SUM of Pass and sumCourse is the SUM of Fail; sort in ascending order by Department.",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"countCourse",
+				"sumCourse"
+			],
+			"ORDER": "sections_dept"
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"countCourse": {
+						"SUM": "sections_pass"
+					}
+				},
+				{
+					"sumCourse": {
+						"SUM": "sections_fail"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"countCourse": 30,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "adhe",
+			"countCourse": 8242,
+			"sumCourse": 122
+		},
+		{
+			"sections_dept": "anat",
+			"countCourse": 1478,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "anth",
+			"countCourse": 11826,
+			"sumCourse": 304
+		},
+		{
+			"sections_dept": "apbi",
+			"countCourse": 12398,
+			"sumCourse": 541
+		},
+		{
+			"sections_dept": "appp",
+			"countCourse": 492,
+			"sumCourse": 6
+		},
+		{
+			"sections_dept": "apsc",
+			"countCourse": 57100,
+			"sumCourse": 3560
+		},
+		{
+			"sections_dept": "arbc",
+			"countCourse": 350,
+			"sumCourse": 10
+		},
+		{
+			"sections_dept": "arch",
+			"countCourse": 16376,
+			"sumCourse": 56
+		},
+		{
+			"sections_dept": "arcl",
+			"countCourse": 1824,
+			"sumCourse": 80
+		},
+		{
+			"sections_dept": "arst",
+			"countCourse": 4523,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "arth",
+			"countCourse": 18999,
+			"sumCourse": 508
+		},
+		{
+			"sections_dept": "asia",
+			"countCourse": 36930,
+			"sumCourse": 1166
+		},
+		{
+			"sections_dept": "asic",
+			"countCourse": 1142,
+			"sumCourse": 14
+		},
+		{
+			"sections_dept": "astr",
+			"countCourse": 14406,
+			"sumCourse": 518
+		},
+		{
+			"sections_dept": "astu",
+			"countCourse": 3092,
+			"sumCourse": 90
+		},
+		{
+			"sections_dept": "atsc",
+			"countCourse": 2008,
+			"sumCourse": 22
+		},
+		{
+			"sections_dept": "audi",
+			"countCourse": 11190,
+			"sumCourse": 110
+		},
+		{
+			"sections_dept": "ba",
+			"countCourse": 9118,
+			"sumCourse": 12
+		},
+		{
+			"sections_dept": "baac",
+			"countCourse": 6975,
+			"sumCourse": 36
+		},
+		{
+			"sections_dept": "babs",
+			"countCourse": 2170,
+			"sumCourse": 18
+		},
+		{
+			"sections_dept": "baen",
+			"countCourse": 2960,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "bafi",
+			"countCourse": 12709,
+			"sumCourse": 28
+		},
+		{
+			"sections_dept": "bahr",
+			"countCourse": 8405,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "bait",
+			"countCourse": 3492,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "bala",
+			"countCourse": 768,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "bama",
+			"countCourse": 8679,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "bams",
+			"countCourse": 3495,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "bapa",
+			"countCourse": 2842,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "basc",
+			"countCourse": 4310,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "basm",
+			"countCourse": 7282,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "baul",
+			"countCourse": 574,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "bioc",
+			"countCourse": 25740,
+			"sumCourse": 1200
+		},
+		{
+			"sections_dept": "biof",
+			"countCourse": 219,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "biol",
+			"countCourse": 251276,
+			"sumCourse": 11560
+		},
+		{
+			"sections_dept": "bmeg",
+			"countCourse": 1712,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "bota",
+			"countCourse": 376,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "busi",
+			"countCourse": 109782,
+			"sumCourse": 12717
+		},
+		{
+			"sections_dept": "caps",
+			"countCourse": 11652,
+			"sumCourse": 480
+		},
+		{
+			"sections_dept": "ccst",
+			"countCourse": 338,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "ceen",
+			"countCourse": 1046,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "cell",
+			"countCourse": 1258,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "cens",
+			"countCourse": 4894,
+			"sumCourse": 48
+		},
+		{
+			"sections_dept": "chbe",
+			"countCourse": 42309,
+			"sumCourse": 1459
+		},
+		{
+			"sections_dept": "chem",
+			"countCourse": 153332,
+			"sumCourse": 14259
+		},
+		{
+			"sections_dept": "chil",
+			"countCourse": 72,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "chin",
+			"countCourse": 34563,
+			"sumCourse": 296
+		},
+		{
+			"sections_dept": "cics",
+			"countCourse": 780,
+			"sumCourse": 6
+		},
+		{
+			"sections_dept": "civl",
+			"countCourse": 85072,
+			"sumCourse": 1451
+		},
+		{
+			"sections_dept": "clch",
+			"countCourse": 158,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "clst",
+			"countCourse": 25709,
+			"sumCourse": 1416
+		},
+		{
+			"sections_dept": "cnps",
+			"countCourse": 23058,
+			"sumCourse": 212
+		},
+		{
+			"sections_dept": "cnrs",
+			"countCourse": 883,
+			"sumCourse": 30
+		},
+		{
+			"sections_dept": "cnto",
+			"countCourse": 65,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "coec",
+			"countCourse": 976,
+			"sumCourse": 8
+		},
+		{
+			"sections_dept": "cogs",
+			"countCourse": 6720,
+			"sumCourse": 132
+		},
+		{
+			"sections_dept": "cohr",
+			"countCourse": 5774,
+			"sumCourse": 18
+		},
+		{
+			"sections_dept": "comm",
+			"countCourse": 283059,
+			"sumCourse": 6252
+		},
+		{
+			"sections_dept": "cons",
+			"countCourse": 14986,
+			"sumCourse": 322
+		},
+		{
+			"sections_dept": "cpen",
+			"countCourse": 3698,
+			"sumCourse": 92
+		},
+		{
+			"sections_dept": "cpsc",
+			"countCourse": 86761,
+			"sumCourse": 5678
+		},
+		{
+			"sections_dept": "crwr",
+			"countCourse": 24981,
+			"sumCourse": 488
+		},
+		{
+			"sections_dept": "dani",
+			"countCourse": 320,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "dent",
+			"countCourse": 5670,
+			"sumCourse": 10
+		},
+		{
+			"sections_dept": "dhyg",
+			"countCourse": 7342,
+			"sumCourse": 91
+		},
+		{
+			"sections_dept": "eced",
+			"countCourse": 3448,
+			"sumCourse": 38
+		},
+		{
+			"sections_dept": "econ",
+			"countCourse": 219390,
+			"sumCourse": 10606
+		},
+		{
+			"sections_dept": "edcp",
+			"countCourse": 5230,
+			"sumCourse": 6
+		},
+		{
+			"sections_dept": "edst",
+			"countCourse": 5809,
+			"sumCourse": 6
+		},
+		{
+			"sections_dept": "educ",
+			"countCourse": 4624,
+			"sumCourse": 114
+		},
+		{
+			"sections_dept": "eece",
+			"countCourse": 5688,
+			"sumCourse": 34
+		},
+		{
+			"sections_dept": "elec",
+			"countCourse": 8136,
+			"sumCourse": 574
+		},
+		{
+			"sections_dept": "ends",
+			"countCourse": 5080,
+			"sumCourse": 28
+		},
+		{
+			"sections_dept": "engl",
+			"countCourse": 134288,
+			"sumCourse": 3082
+		},
+		{
+			"sections_dept": "enph",
+			"countCourse": 2124,
+			"sumCourse": 24
+		},
+		{
+			"sections_dept": "envr",
+			"countCourse": 3146,
+			"sumCourse": 32
+		},
+		{
+			"sections_dept": "eosc",
+			"countCourse": 133395,
+			"sumCourse": 4758
+		},
+		{
+			"sections_dept": "epse",
+			"countCourse": 24928,
+			"sumCourse": 70
+		},
+		{
+			"sections_dept": "etec",
+			"countCourse": 11108,
+			"sumCourse": 46
+		},
+		{
+			"sections_dept": "fhis",
+			"countCourse": 48,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "fipr",
+			"countCourse": 4654,
+			"sumCourse": 48
+		},
+		{
+			"sections_dept": "fish",
+			"countCourse": 280,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "fist",
+			"countCourse": 10470,
+			"sumCourse": 388
+		},
+		{
+			"sections_dept": "fmst",
+			"countCourse": 27059,
+			"sumCourse": 908
+		},
+		{
+			"sections_dept": "fnel",
+			"countCourse": 288,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "fnh",
+			"countCourse": 63383,
+			"sumCourse": 828
+		},
+		{
+			"sections_dept": "fnis",
+			"countCourse": 506,
+			"sumCourse": 26
+		},
+		{
+			"sections_dept": "food",
+			"countCourse": 2622,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "fopr",
+			"countCourse": 1674,
+			"sumCourse": 63
+		},
+		{
+			"sections_dept": "fre",
+			"countCourse": 8819,
+			"sumCourse": 66
+		},
+		{
+			"sections_dept": "fren",
+			"countCourse": 40317,
+			"sumCourse": 1420
+		},
+		{
+			"sections_dept": "frst",
+			"countCourse": 38104,
+			"sumCourse": 1170
+		},
+		{
+			"sections_dept": "gbpr",
+			"countCourse": 26,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "geob",
+			"countCourse": 27092,
+			"sumCourse": 1286
+		},
+		{
+			"sections_dept": "geog",
+			"countCourse": 53089,
+			"sumCourse": 1788
+		},
+		{
+			"sections_dept": "germ",
+			"countCourse": 32804,
+			"sumCourse": 468
+		},
+		{
+			"sections_dept": "gpp",
+			"countCourse": 406,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "grek",
+			"countCourse": 292,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "grsj",
+			"countCourse": 6928,
+			"sumCourse": 132
+		},
+		{
+			"sections_dept": "gsat",
+			"countCourse": 332,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "hebr",
+			"countCourse": 200,
+			"sumCourse": 12
+		},
+		{
+			"sections_dept": "hgse",
+			"countCourse": 1338,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "hinu",
+			"countCourse": 294,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "hist",
+			"countCourse": 49135,
+			"sumCourse": 1884
+		},
+		{
+			"sections_dept": "hunu",
+			"countCourse": 162,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "iar",
+			"countCourse": 14,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "igen",
+			"countCourse": 2230,
+			"sumCourse": 22
+		},
+		{
+			"sections_dept": "info",
+			"countCourse": 80,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "isci",
+			"countCourse": 2004,
+			"sumCourse": 16
+		},
+		{
+			"sections_dept": "ital",
+			"countCourse": 8948,
+			"sumCourse": 344
+		},
+		{
+			"sections_dept": "itst",
+			"countCourse": 1680,
+			"sumCourse": 72
+		},
+		{
+			"sections_dept": "iwme",
+			"countCourse": 46,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "japn",
+			"countCourse": 24404,
+			"sumCourse": 1227
+		},
+		{
+			"sections_dept": "jrnl",
+			"countCourse": 1082,
+			"sumCourse": 6
+		},
+		{
+			"sections_dept": "kin",
+			"countCourse": 43855,
+			"sumCourse": 782
+		},
+		{
+			"sections_dept": "korn",
+			"countCourse": 1940,
+			"sumCourse": 70
+		},
+		{
+			"sections_dept": "lais",
+			"countCourse": 26,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "larc",
+			"countCourse": 5421,
+			"sumCourse": 12
+		},
+		{
+			"sections_dept": "laso",
+			"countCourse": 1032,
+			"sumCourse": 14
+		},
+		{
+			"sections_dept": "last",
+			"countCourse": 858,
+			"sumCourse": 26
+		},
+		{
+			"sections_dept": "latn",
+			"countCourse": 1192,
+			"sumCourse": 98
+		},
+		{
+			"sections_dept": "law",
+			"countCourse": 33891,
+			"sumCourse": 148
+		},
+		{
+			"sections_dept": "lfs",
+			"countCourse": 16084,
+			"sumCourse": 252
+		},
+		{
+			"sections_dept": "libe",
+			"countCourse": 3076,
+			"sumCourse": 8
+		},
+		{
+			"sections_dept": "libr",
+			"countCourse": 10279,
+			"sumCourse": 14
+		},
+		{
+			"sections_dept": "ling",
+			"countCourse": 31568,
+			"sumCourse": 836
+		},
+		{
+			"sections_dept": "lled",
+			"countCourse": 14266,
+			"sumCourse": 403
+		},
+		{
+			"sections_dept": "math",
+			"countCourse": 248864,
+			"sumCourse": 29326
+		},
+		{
+			"sections_dept": "mdvl",
+			"countCourse": 766,
+			"sumCourse": 24
+		},
+		{
+			"sections_dept": "mech",
+			"countCourse": 62388,
+			"sumCourse": 2638
+		},
+		{
+			"sections_dept": "medg",
+			"countCourse": 3487,
+			"sumCourse": 20
+		},
+		{
+			"sections_dept": "medi",
+			"countCourse": 1717,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "micb",
+			"countCourse": 42098,
+			"sumCourse": 1444
+		},
+		{
+			"sections_dept": "midw",
+			"countCourse": 2427,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "mine",
+			"countCourse": 19432,
+			"sumCourse": 237
+		},
+		{
+			"sections_dept": "mrne",
+			"countCourse": 218,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "mtrl",
+			"countCourse": 21558,
+			"sumCourse": 797
+		},
+		{
+			"sections_dept": "musc",
+			"countCourse": 24097,
+			"sumCourse": 1012
+		},
+		{
+			"sections_dept": "name",
+			"countCourse": 566,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "nest",
+			"countCourse": 3116,
+			"sumCourse": 152
+		},
+		{
+			"sections_dept": "nrsc",
+			"countCourse": 1094,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "nurs",
+			"countCourse": 29588,
+			"sumCourse": 24
+		},
+		{
+			"sections_dept": "obst",
+			"countCourse": 386,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "onco",
+			"countCourse": 288,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "path",
+			"countCourse": 9003,
+			"sumCourse": 8
+		},
+		{
+			"sections_dept": "pcth",
+			"countCourse": 4820,
+			"sumCourse": 34
+		},
+		{
+			"sections_dept": "pers",
+			"countCourse": 455,
+			"sumCourse": 10
+		},
+		{
+			"sections_dept": "phar",
+			"countCourse": 87612,
+			"sumCourse": 96
+		},
+		{
+			"sections_dept": "phil",
+			"countCourse": 31804,
+			"sumCourse": 2114
+		},
+		{
+			"sections_dept": "phrm",
+			"countCourse": 2158,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "phth",
+			"countCourse": 9526,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "phys",
+			"countCourse": 98312,
+			"sumCourse": 7202
+		},
+		{
+			"sections_dept": "plan",
+			"countCourse": 2685,
+			"sumCourse": 8
+		},
+		{
+			"sections_dept": "poli",
+			"countCourse": 61159,
+			"sumCourse": 1936
+		},
+		{
+			"sections_dept": "pols",
+			"countCourse": 440,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "port",
+			"countCourse": 760,
+			"sumCourse": 12
+		},
+		{
+			"sections_dept": "psyc",
+			"countCourse": 188615,
+			"sumCourse": 10670
+		},
+		{
+			"sections_dept": "punj",
+			"countCourse": 1444,
+			"sumCourse": 36
+		},
+		{
+			"sections_dept": "relg",
+			"countCourse": 3570,
+			"sumCourse": 94
+		},
+		{
+			"sections_dept": "rgla",
+			"countCourse": 198,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "rhsc",
+			"countCourse": 3796,
+			"sumCourse": 16
+		},
+		{
+			"sections_dept": "rmes",
+			"countCourse": 1714,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "rmst",
+			"countCourse": 312,
+			"sumCourse": 34
+		},
+		{
+			"sections_dept": "rsot",
+			"countCourse": 7730,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "russ",
+			"countCourse": 3280,
+			"sumCourse": 46
+		},
+		{
+			"sections_dept": "sans",
+			"countCourse": 164,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "scan",
+			"countCourse": 1618,
+			"sumCourse": 24
+		},
+		{
+			"sections_dept": "scie",
+			"countCourse": 5698,
+			"sumCourse": 170
+		},
+		{
+			"sections_dept": "soci",
+			"countCourse": 19804,
+			"sumCourse": 413
+		},
+		{
+			"sections_dept": "soil",
+			"countCourse": 476,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "sowk",
+			"countCourse": 12711,
+			"sumCourse": 38
+		},
+		{
+			"sections_dept": "span",
+			"countCourse": 27085,
+			"sumCourse": 1076
+		},
+		{
+			"sections_dept": "spha",
+			"countCourse": 9745,
+			"sumCourse": 18
+		},
+		{
+			"sections_dept": "spph",
+			"countCourse": 12812,
+			"sumCourse": 30
+		},
+		{
+			"sections_dept": "stat",
+			"countCourse": 35761,
+			"sumCourse": 1560
+		},
+		{
+			"sections_dept": "sts",
+			"countCourse": 72,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "surg",
+			"countCourse": 364,
+			"sumCourse": 10
+		},
+		{
+			"sections_dept": "swed",
+			"countCourse": 674,
+			"sumCourse": 8
+		},
+		{
+			"sections_dept": "test",
+			"countCourse": 3,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "thtr",
+			"countCourse": 10432,
+			"sumCourse": 170
+		},
+		{
+			"sections_dept": "udes",
+			"countCourse": 236,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "ufor",
+			"countCourse": 238,
+			"sumCourse": 2
+		},
+		{
+			"sections_dept": "urst",
+			"countCourse": 1296,
+			"sumCourse": 4
+		},
+		{
+			"sections_dept": "ursy",
+			"countCourse": 42,
+			"sumCourse": 0
+		},
+		{
+			"sections_dept": "vant",
+			"countCourse": 784,
+			"sumCourse": 36
+		},
+		{
+			"sections_dept": "visa",
+			"countCourse": 23881,
+			"sumCourse": 562
+		},
+		{
+			"sections_dept": "wood",
+			"countCourse": 9968,
+			"sumCourse": 182
+		},
+		{
+			"sections_dept": "wrds",
+			"countCourse": 7154,
+			"sumCourse": 318
+		},
+		{
+			"sections_dept": "zool",
+			"countCourse": 239,
+			"sumCourse": 0
+		}
+	]
+}

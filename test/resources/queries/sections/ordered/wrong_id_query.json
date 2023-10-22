@@ -1,0 +1,31 @@
+{
+  "title": "wrong_id",
+  "input": {
+
+      "WHERE":{
+  
+         "GT":{
+  
+            "broken_avg":97
+  
+         }
+  
+      },
+  
+      "OPTIONS":{
+  
+         "COLUMNS":[
+  
+            "broken_dept",
+  
+            "broken_avg"
+  
+         ],
+  
+         "ORDER":"broken_avg"
+  
+      }
+  },
+  "errorExpected": true,
+  "expected": "InsightError"
+}

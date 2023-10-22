@@ -1,0 +1,262 @@
+{
+	"title": "succeed20",
+	"input": {
+		"WHERE": {
+			"OR": [
+				{
+					"AND": [
+						{
+							"GT": {
+								"sections_avg": 90
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "adhe"
+							}
+						}
+					]
+				},
+				{
+					"EQ": {
+						"sections_avg": 95
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_uuid",
+				"sections_instructor"
+			],
+			"ORDER": "sections_instructor"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_uuid": "10582",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "94901",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "98843",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "96196",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "93964",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "28878",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "19491",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "2676",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "49774",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "29972",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "29971",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "86831",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "59530",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "72706",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "86975",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "16691",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "10017",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "81354",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "71171",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "1386",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "1385",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "28350",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "43502",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "85075",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "46425",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "19184",
+			"sections_instructor": ""
+		},
+		{
+			"sections_uuid": "75158",
+			"sections_instructor": "acheson, alison"
+		},
+		{
+			"sections_uuid": "91932",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "85074",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "79479",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "75628",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "46423",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "19187",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "68543",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "68540",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "68539",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "19182",
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_uuid": "88881",
+			"sections_instructor": "clark, natalie"
+		},
+		{
+			"sections_uuid": "94900",
+			"sections_instructor": "de longis, anita"
+		},
+		{
+			"sections_uuid": "49773",
+			"sections_instructor": "dixon, david"
+		},
+		{
+			"sections_uuid": "43501",
+			"sections_instructor": "dumont, guy a"
+		},
+		{
+			"sections_uuid": "78875",
+			"sections_instructor": "falk, clifford"
+		},
+		{
+			"sections_uuid": "10016",
+			"sections_instructor": "gallipoli, giovanni"
+		},
+		{
+			"sections_uuid": "92881",
+			"sections_instructor": "galloway, steve"
+		},
+		{
+			"sections_uuid": "26257",
+			"sections_instructor": "graefe, sara"
+		},
+		{
+			"sections_uuid": "93963",
+			"sections_instructor": "langager, graeme"
+		},
+		{
+			"sections_uuid": "28877",
+			"sections_instructor": "langager, graeme"
+		},
+		{
+			"sections_uuid": "19490",
+			"sections_instructor": "langager, graeme"
+		},
+		{
+			"sections_uuid": "46407",
+			"sections_instructor": "medved, maureen"
+		},
+		{
+			"sections_uuid": "16690",
+			"sections_instructor": "petrina, stephen"
+		},
+		{
+			"sections_uuid": "96195",
+			"sections_instructor": "phillips, craig"
+		},
+		{
+			"sections_uuid": "28349",
+			"sections_instructor": "schultz, izabela"
+		},
+		{
+			"sections_uuid": "46406",
+			"sections_instructor": "svendsen, linda jane"
+		},
+		{
+			"sections_uuid": "76362",
+			"sections_instructor": "vadeboncoeur, jennifer"
+		},
+		{
+			"sections_uuid": "68557",
+			"sections_instructor": "vanwynsberghe, robert"
+		},
+		{
+			"sections_uuid": "86974",
+			"sections_instructor": "zumbo, bruno"
+		}
+	]
+}

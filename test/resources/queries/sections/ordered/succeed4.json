@@ -1,0 +1,36 @@
+{
+	"title": "succeed4",
+	"input": {
+		"WHERE": {
+			"EQ": {
+				"sections_fail": 95
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_pass"
+			],
+			"ORDER": "sections_pass"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "math",
+			"sections_pass": 816
+		},
+		{
+			"sections_dept": "math",
+			"sections_pass": 874
+		},
+		{
+			"sections_dept": "biol",
+			"sections_pass": 1174
+		},
+		{
+			"sections_dept": "biol",
+			"sections_pass": 1174
+		}
+	]
+}

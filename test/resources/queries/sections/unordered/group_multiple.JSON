@@ -1,0 +1,4176 @@
+{
+	"title": "c2 apply_multiple",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_year": 2015
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_year",
+				"sections_title",
+				"yearSum",
+				"yearMax",
+				"yearMin"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_year",
+				"sections_title"
+			],
+			"APPLY": [
+				{
+					"yearSum": {
+						"SUM": "sections_avg"
+					}
+				},
+				{
+					"yearMax": {
+						"MAX": "sections_avg"
+					}
+				},
+				{
+					"yearMin": {
+						"MIN": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+			{
+				"sections_year": 2016,
+				"sections_title": "teach adult",
+				"yearSum": 155.59,
+				"yearMax": 79.88,
+				"yearMin": 75.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "inst adul educ",
+				"yearSum": 79.33,
+				"yearMax": 79.33,
+				"yearMin": 79.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "dev wkshp/sem",
+				"yearSum": 179.57,
+				"yearMax": 93.33,
+				"yearMin": 86.24
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "com adult educ",
+				"yearSum": 260.57,
+				"yearMax": 91.29,
+				"yearMin": 83.87
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adul educ",
+				"yearSum": 151.16,
+				"yearMax": 78.2,
+				"yearMin": 72.96
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "gross anat limbs",
+				"yearSum": 86.29,
+				"yearMax": 86.29,
+				"yearMin": 86.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "first nations bc",
+				"yearSum": 84.67,
+				"yearMax": 84.67,
+				"yearMin": 84.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro medcl anth",
+				"yearSum": 74.16,
+				"yearMax": 74.16,
+				"yearMin": 74.16
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "anthro statistcs",
+				"yearSum": 60.05,
+				"yearMax": 60.05,
+				"yearMin": 60.05
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro biometeoro",
+				"yearSum": 71.88,
+				"yearMax": 71.88,
+				"yearMin": 71.88
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "animal phys i",
+				"yearSum": 77.63,
+				"yearMax": 77.63,
+				"yearMin": 77.63
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "animals&society",
+				"yearSum": 83.22,
+				"yearMax": 83.22,
+				"yearMin": 83.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "plnt phys",
+				"yearSum": 67,
+				"yearMax": 67,
+				"yearMin": 67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "soil process",
+				"yearSum": 79.71,
+				"yearMax": 79.71,
+				"yearMin": 79.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "animls globl iss",
+				"yearSum": 82.93,
+				"yearMax": 82.93,
+				"yearMin": 82.93
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "plnt-micr inter",
+				"yearSum": 160.18,
+				"yearMax": 81,
+				"yearMin": 79.18
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sustn & ldrshp",
+				"yearSum": 81.64,
+				"yearMax": 81.64,
+				"yearMin": 81.64
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "eng analysis i",
+				"yearSum": 73.18,
+				"yearMax": 73.18,
+				"yearMin": 73.18
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "matter&enrgy i",
+				"yearSum": 75.08,
+				"yearMax": 75.08,
+				"yearMin": 75.08
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "weap & arms cntl",
+				"yearSum": 79.7,
+				"yearMax": 79.7,
+				"yearMin": 79.7
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mtrl&mthd constr",
+				"yearSum": 84.37,
+				"yearMax": 84.37,
+				"yearMin": 84.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "arch design",
+				"yearSum": 83.71,
+				"yearMax": 83.71,
+				"yearMin": 83.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "structures i",
+				"yearSum": 85.36,
+				"yearMax": 85.36,
+				"yearMin": 85.36
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "design media i",
+				"yearSum": 81.31,
+				"yearMax": 81.31,
+				"yearMin": 81.31
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "arch design iii",
+				"yearSum": 328.5,
+				"yearMax": 86.25,
+				"yearMin": 80
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "arch technol ii",
+				"yearSum": 83.47,
+				"yearMax": 83.47,
+				"yearMin": 83.47
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "arch design v",
+				"yearSum": 337.53,
+				"yearMax": 89.25,
+				"yearMin": 80.78
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grad project  i",
+				"yearSum": 85.14,
+				"yearMax": 85.14,
+				"yearMin": 85.14
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grad project ii",
+				"yearSum": 84.62,
+				"yearMax": 84.62,
+				"yearMin": 84.62
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "semnr hist&thry",
+				"yearSum": 82.1,
+				"yearMax": 82.1,
+				"yearMin": 82.1
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "research methods",
+				"yearSum": 162.21,
+				"yearMax": 81.49,
+				"yearMin": 80.72
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "archival dplmtcs",
+				"yearSum": 86.92,
+				"yearMax": 86.92,
+				"yearMin": 86.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "arr/desc arch",
+				"yearSum": 83.89,
+				"yearMax": 83.89,
+				"yearMin": 83.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mgmt curr recrds",
+				"yearSum": 83.96,
+				"yearMax": 83.96,
+				"yearMin": 83.96
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "presrv dig recds",
+				"yearSum": 86.6,
+				"yearMax": 86.6,
+				"yearMin": 86.6
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "foip&priv rcrds",
+				"yearSum": 73.56,
+				"yearMax": 73.56,
+				"yearMin": 73.56
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "arch sys & prof",
+				"yearSum": 83.67,
+				"yearMax": 83.67,
+				"yearMin": 83.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "preservation",
+				"yearSum": 169.08,
+				"yearMax": 85,
+				"yearMin": 84.08
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "vis env mod&post",
+				"yearSum": 72.76,
+				"yearMax": 72.76,
+				"yearMin": 72.76
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "hist of photogry",
+				"yearSum": 76.85,
+				"yearMax": 76.85,
+				"yearMin": 76.85
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "jpn sex&gend flm",
+				"yearSum": 72.34,
+				"yearMax": 72.34,
+				"yearMin": 72.34
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "premodern japan",
+				"yearSum": 76.98,
+				"yearMax": 76.98,
+				"yearMin": 76.98
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "japn religions",
+				"yearSum": 76.96,
+				"yearMax": 76.96,
+				"yearMin": 76.96
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int rl prmd e as",
+				"yearSum": 70.35,
+				"yearMax": 70.35,
+				"yearMin": 70.35
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "chin poli th&ins",
+				"yearSum": 74.18,
+				"yearMax": 74.18,
+				"yearMin": 74.18
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int astronomy i",
+				"yearSum": 74.96,
+				"yearMax": 74.96,
+				"yearMin": 74.96
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "astro frontiers",
+				"yearSum": 71.24,
+				"yearMax": 71.24,
+				"yearMin": 71.24
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int global citiz",
+				"yearSum": 154.63,
+				"yearMax": 79.63,
+				"yearMin": 75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "acous & art phon",
+				"yearSum": 83.42,
+				"yearMax": 83.42,
+				"yearMin": 83.42
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fundamental audi",
+				"yearSum": 86.22,
+				"yearMax": 86.22,
+				"yearMin": 86.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "hearng and noise",
+				"yearSum": 91.75,
+				"yearMax": 91.75,
+				"yearMin": 91.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cochl implants",
+				"yearSum": 89.83,
+				"yearMax": 89.83,
+				"yearMin": 89.83
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lang dev life",
+				"yearSum": 93.2,
+				"yearMax": 93.2,
+				"yearMin": 93.2
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "creativity",
+				"yearSum": 258.51,
+				"yearMax": 87.24,
+				"yearMin": 84.74
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ldrshp develpmnt",
+				"yearSum": 246.55,
+				"yearMax": 82.71,
+				"yearMin": 81.41
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "financial rept'g",
+				"yearSum": 154.67,
+				"yearMax": 77.67,
+				"yearMin": 77
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fin stmt anly i",
+				"yearSum": 164.46,
+				"yearMax": 82.7,
+				"yearMin": 81.76
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fndmntl accnting",
+				"yearSum": 161.31,
+				"yearMax": 81.69,
+				"yearMin": 79.62
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fndtns  accnting",
+				"yearSum": 81.05,
+				"yearMax": 81.05,
+				"yearMin": 81.05
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "data anly&utiliz",
+				"yearSum": 170.4,
+				"yearMax": 85.89,
+				"yearMin": 84.51
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "app stat mgmt",
+				"yearSum": 78.62,
+				"yearMax": 78.62,
+				"yearMin": 78.62
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grw&exit venture",
+				"yearSum": 83.17,
+				"yearMax": 83.17,
+				"yearMin": 83.17
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intrapreneurship",
+				"yearSum": 84.68,
+				"yearMax": 84.68,
+				"yearMin": 84.68
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "innov&entrepren",
+				"yearSum": 160.48,
+				"yearMax": 81.22,
+				"yearMin": 79.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro finance",
+				"yearSum": 424.46,
+				"yearMax": 88.39,
+				"yearMin": 78.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "tpc corp finance",
+				"yearSum": 83.92,
+				"yearMax": 83.92,
+				"yearMin": 83.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "invest theory",
+				"yearSum": 707.72,
+				"yearMax": 84.02,
+				"yearMin": 72.55
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int rate risk mg",
+				"yearSum": 84.26,
+				"yearMax": 84.26,
+				"yearMin": 84.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fin engineering",
+				"yearSum": 83.6,
+				"yearMax": 83.6,
+				"yearMin": 83.6
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intntl finan env",
+				"yearSum": 166.48,
+				"yearMax": 83.48,
+				"yearMin": 83
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intl finl mngmnt",
+				"yearSum": 83.44,
+				"yearMax": 83.44,
+				"yearMin": 83.44
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "principl finance",
+				"yearSum": 172.74,
+				"yearMax": 87.69,
+				"yearMin": 85.05
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "2 party negotns",
+				"yearSum": 239.83,
+				"yearMax": 81.18,
+				"yearMin": 77.85
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mng'g change",
+				"yearSum": 76.82,
+				"yearMax": 76.82,
+				"yearMin": 76.82
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mng employ rel",
+				"yearSum": 82.82,
+				"yearMax": 82.82,
+				"yearMin": 82.82
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "org behav",
+				"yearSum": 320.99,
+				"yearMax": 81.24,
+				"yearMin": 77.76
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prj mgt bsn sol",
+				"yearSum": 82.92,
+				"yearMax": 82.92,
+				"yearMin": 82.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mng info tech",
+				"yearSum": 83.15,
+				"yearMax": 83.15,
+				"yearMin": 83.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "new product dev",
+				"yearSum": 167.88,
+				"yearMax": 84.34,
+				"yearMin": 83.54
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mrkt research",
+				"yearSum": 166.75,
+				"yearMax": 86.82,
+				"yearMin": 79.93
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "services mgnt",
+				"yearSum": 84.71,
+				"yearMax": 84.71,
+				"yearMin": 84.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prod serv manage",
+				"yearSum": 160.39,
+				"yearMax": 80.39,
+				"yearMin": 80
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "marketing",
+				"yearSum": 319.29,
+				"yearMax": 82.45,
+				"yearMin": 77.57
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prob mgmt models",
+				"yearSum": 84.29,
+				"yearMax": 84.29,
+				"yearMin": 84.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "stoch processes",
+				"yearSum": 84.86,
+				"yearMax": 84.86,
+				"yearMin": 84.86
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "optml dcsnmkg i",
+				"yearSum": 79.15,
+				"yearMax": 79.15,
+				"yearMin": 79.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "optml dcsnmkg ii",
+				"yearSum": 79.31,
+				"yearMax": 79.31,
+				"yearMin": 79.31
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "consult prac i",
+				"yearSum": 83.77,
+				"yearMax": 83.77,
+				"yearMin": 83.77
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "managerl decisns",
+				"yearSum": 163.64,
+				"yearMax": 82.03,
+				"yearMin": 81.61
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fnd mgr econ",
+				"yearSum": 332.3,
+				"yearMax": 85.4,
+				"yearMin": 80.64
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "supply chain mng",
+				"yearSum": 81.14,
+				"yearMax": 81.14,
+				"yearMin": 81.14
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "supply ch anyl",
+				"yearSum": 85.12,
+				"yearMax": 85.12,
+				"yearMin": 85.12
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "oper & log",
+				"yearSum": 244.73,
+				"yearMax": 83.57,
+				"yearMin": 78.94
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "consult&decision",
+				"yearSum": 79.35,
+				"yearMax": 79.35,
+				"yearMin": 79.35
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intrntl trdg env",
+				"yearSum": 82.07,
+				"yearMax": 82.07,
+				"yearMin": 82.07
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "real estate inv",
+				"yearSum": 85.62,
+				"yearMax": 85.62,
+				"yearMin": 85.62
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "proteins",
+				"yearSum": 75.79,
+				"yearMax": 75.79,
+				"yearMin": 75.79
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv bioc technqs",
+				"yearSum": 87,
+				"yearMax": 87,
+				"yearMin": 87
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv tpcs prot ch",
+				"yearSum": 86.28,
+				"yearMax": 86.28,
+				"yearMin": 86.28
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "biology of cell",
+				"yearSum": 321.67,
+				"yearMax": 83.68,
+				"yearMin": 76.2
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "bio alg,fung&bry",
+				"yearSum": 68.87,
+				"yearMax": 68.87,
+				"yearMin": 68.87
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fund genetics",
+				"yearSum": 144.26,
+				"yearMax": 74.72,
+				"yearMin": 69.54
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fund of biostats",
+				"yearSum": 77.61,
+				"yearMax": 77.61,
+				"yearMin": 77.61
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "struc&repr fungi",
+				"yearSum": 77.3,
+				"yearMax": 77.3,
+				"yearMin": 77.3
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intgrt'd bio lab",
+				"yearSum": 78.05,
+				"yearMax": 78.05,
+				"yearMin": 78.05
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "human hrdty evol",
+				"yearSum": 79.27,
+				"yearMax": 79.27,
+				"yearMin": 79.27
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "plnt phyl 1:nutr",
+				"yearSum": 69.51,
+				"yearMax": 69.51,
+				"yearMin": 69.51
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ecol methodology",
+				"yearSum": 86.1,
+				"yearMax": 86.1,
+				"yearMin": 86.1
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "evolutionary eco",
+				"yearSum": 73.53,
+				"yearMax": 73.53,
+				"yearMin": 73.53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ornith&herpetlgy",
+				"yearSum": 85.71,
+				"yearMax": 85.71,
+				"yearMin": 85.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "evl mor mar invr",
+				"yearSum": 88.43,
+				"yearMax": 88.43,
+				"yearMin": 88.43
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "evo cell biology",
+				"yearSum": 84.03,
+				"yearMax": 84.03,
+				"yearMin": 84.03
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "anim cell molec",
+				"yearSum": 87.58,
+				"yearMax": 87.58,
+				"yearMin": 87.58
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cell biol intrfk",
+				"yearSum": 86.28,
+				"yearMax": 86.28,
+				"yearMin": 86.28
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "comp neurobiolgy",
+				"yearSum": 77.48,
+				"yearMax": 77.48,
+				"yearMin": 77.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "comp env physiol",
+				"yearSum": 72.87,
+				"yearMax": 72.87,
+				"yearMin": 72.87
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "devlpmt neurbiol",
+				"yearSum": 88.33,
+				"yearMax": 88.33,
+				"yearMin": 88.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "biol of the cell",
+				"yearSum": 86.42,
+				"yearMax": 86.42,
+				"yearMin": 86.42
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "clin&ind bio eng",
+				"yearSum": 80.7,
+				"yearMax": 80.7,
+				"yearMin": 80.7
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cl&ind biomd eng",
+				"yearSum": 84.45,
+				"yearMax": 84.45,
+				"yearMin": 84.45
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "m.a. sc. thesis",
+				"yearSum": 85.6,
+				"yearMax": 85.6,
+				"yearMin": 85.6
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sem in botany",
+				"yearSum": 90.71,
+				"yearMax": 90.71,
+				"yearMin": 90.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr fncl acct",
+				"yearSum": 142.83,
+				"yearMax": 72.95,
+				"yearMin": 69.88
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr mgmt acct",
+				"yearSum": 136.01,
+				"yearMax": 70.78,
+				"yearMin": 65.23
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "organiztl bhvr",
+				"yearSum": 217.33,
+				"yearMax": 75,
+				"yearMin": 68.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "found re apprai",
+				"yearSum": 4,
+				"yearMax": 4,
+				"yearMin": 4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "info systems",
+				"yearSum": 71.92,
+				"yearMax": 71.92,
+				"yearMin": 71.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intm fnc acct i",
+				"yearSum": 220.45,
+				"yearMax": 74.87,
+				"yearMin": 72.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cost accounting",
+				"yearSum": 72.15,
+				"yearMax": 72.15,
+				"yearMin": 72.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "business finc",
+				"yearSum": 75.35,
+				"yearMax": 75.35,
+				"yearMin": 75.35
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intm fnc acct ii",
+				"yearSum": 137.51,
+				"yearMax": 70.07,
+				"yearMin": 67.44
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv accounting",
+				"yearSum": 143.07,
+				"yearMax": 73,
+				"yearMin": 70.07
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prin audit",
+				"yearSum": 221.18,
+				"yearMax": 75.63,
+				"yearMin": 71.52
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "strg mngmnt bus",
+				"yearSum": 78.29,
+				"yearMax": 78.29,
+				"yearMin": 78.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv cel&mol phys",
+				"yearSum": 85.33,
+				"yearMax": 85.33,
+				"yearMin": 85.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "gender & nation",
+				"yearSum": 78.53,
+				"yearMax": 78.53,
+				"yearMin": 78.53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mass&enrgy balnc",
+				"yearSum": 71.41,
+				"yearMax": 71.41,
+				"yearMin": 71.41
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "math operations",
+				"yearSum": 90.54,
+				"yearMax": 90.54,
+				"yearMin": 90.54
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "moment heat mass",
+				"yearSum": 88.25,
+				"yearMax": 88.25,
+				"yearMin": 88.25
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "str bnd equ chem",
+				"yearSum": 63.44,
+				"yearMax": 63.44,
+				"yearMin": 63.44
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "strctr bond chem",
+				"yearSum": 687.75,
+				"yearMax": 74.67,
+				"yearMin": 61.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr orgnc chem",
+				"yearSum": 66.53,
+				"yearMax": 66.53,
+				"yearMin": 66.53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "coord chem",
+				"yearSum": 70.24,
+				"yearMax": 70.24,
+				"yearMin": 70.24
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro chem anlys",
+				"yearSum": 75.35,
+				"yearMax": 75.35,
+				"yearMin": 75.35
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "org chem lab",
+				"yearSum": 515.45,
+				"yearMax": 77.06,
+				"yearMin": 70.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "org chem engneer",
+				"yearSum": 65.28,
+				"yearMax": 65.28,
+				"yearMin": 65.28
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "communcting chem",
+				"yearSum": 157.29,
+				"yearMax": 79.55,
+				"yearMin": 77.74
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "aqueous envirmnt",
+				"yearSum": 75.21,
+				"yearMax": 75.21,
+				"yearMin": 75.21
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr quantm mech",
+				"yearSum": 75.33,
+				"yearMax": 75.33,
+				"yearMin": 75.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "chem integ lab i",
+				"yearSum": 567.39,
+				"yearMax": 76.4,
+				"yearMin": 53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "integ chem lab i",
+				"yearSum": 214.16,
+				"yearMax": 75.79,
+				"yearMin": 68.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv org chem",
+				"yearSum": 73.11,
+				"yearMax": 73.11,
+				"yearMin": 73.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "chem integ lab 2",
+				"yearSum": 224.8,
+				"yearMax": 77,
+				"yearMin": 72.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intg chem lab 2",
+				"yearSum": 77.33,
+				"yearMax": 77.33,
+				"yearMin": 77.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "biophysical chem",
+				"yearSum": 86.4,
+				"yearMax": 86.4,
+				"yearMin": 86.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "polymer chem",
+				"yearSum": 73.59,
+				"yearMax": 73.59,
+				"yearMin": 73.59
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "bioorgan chem",
+				"yearSum": 74.38,
+				"yearMax": 74.38,
+				"yearMin": 74.38
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "bio-inorganic",
+				"yearSum": 84.29,
+				"yearMax": 84.29,
+				"yearMin": 84.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "bioinorganc chem",
+				"yearSum": 80.17,
+				"yearMax": 80.17,
+				"yearMin": 80.17
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv bioorg chem",
+				"yearSum": 77.5,
+				"yearMax": 77.5,
+				"yearMin": 77.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "clas poet tang",
+				"yearSum": 226.72,
+				"yearMax": 77.05,
+				"yearMin": 73.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mod chin lit 1",
+				"yearSum": 310.97,
+				"yearMax": 78.66,
+				"yearMin": 76.81
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int md ch lit h",
+				"yearSum": 76.05,
+				"yearMax": 76.05,
+				"yearMin": 76.05
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "civl engineer i",
+				"yearSum": 87.74,
+				"yearMax": 87.74,
+				"yearMin": 87.74
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "civl eng matl",
+				"yearSum": 77.55,
+				"yearMax": 77.55,
+				"yearMin": 77.55
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "urbn trans systm",
+				"yearSum": 82.29,
+				"yearMax": 82.29,
+				"yearMin": 82.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "clascl ch 1 (nh)",
+				"yearSum": 77.43,
+				"yearMax": 77.43,
+				"yearMin": 77.43
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "arch greece&rome",
+				"yearSum": 71.9,
+				"yearMax": 71.9,
+				"yearMin": 71.9
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ancient greece",
+				"yearSum": 76.17,
+				"yearMax": 76.17,
+				"yearMin": 76.17
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "greek roman game",
+				"yearSum": 74.36,
+				"yearMax": 74.36,
+				"yearMin": 74.36
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "wmn bronz",
+				"yearSum": 75.31,
+				"yearMax": 75.31,
+				"yearMin": 75.31
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "basic intvw skls",
+				"yearSum": 423,
+				"yearMax": 88.57,
+				"yearMin": 82.6
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fmly ed & consul",
+				"yearSum": 86.7,
+				"yearMax": 86.7,
+				"yearMin": 86.7
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int thry counsel",
+				"yearSum": 83.39,
+				"yearMax": 83.39,
+				"yearMin": 83.39
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "psnl soc dv adlt",
+				"yearSum": 89.17,
+				"yearMax": 89.17,
+				"yearMin": 89.17
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "counslng adults",
+				"yearSum": 89.06,
+				"yearMax": 89.06,
+				"yearMin": 89.06
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adlt psychpathlg",
+				"yearSum": 95,
+				"yearMax": 95,
+				"yearMin": 95
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "group counsling",
+				"yearSum": 89.4,
+				"yearMax": 89.4,
+				"yearMin": 89.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "career planning",
+				"yearSum": 89,
+				"yearMax": 89,
+				"yearMin": 89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "",
+				"yearSum": 243.56,
+				"yearMax": 92.22,
+				"yearMin": 74.45
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int cog sys",
+				"yearSum": 70.53,
+				"yearMax": 70.53,
+				"yearMin": 70.53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "seminar cog sys",
+				"yearSum": 75.33,
+				"yearMax": 75.33,
+				"yearMin": 75.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "stratgc staffing",
+				"yearSum": 74.59,
+				"yearMax": 74.59,
+				"yearMin": 74.59
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr org consult",
+				"yearSum": 76.11,
+				"yearMax": 76.11,
+				"yearMin": 76.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "organztnl change",
+				"yearSum": 78.35,
+				"yearMax": 78.35,
+				"yearMin": 78.35
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "leadership",
+				"yearSum": 81.21,
+				"yearMax": 81.21,
+				"yearMin": 81.21
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "log&ops managmnt",
+				"yearSum": 378.62,
+				"yearMax": 78.03,
+				"yearMin": 71.64
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "entrepreneurship",
+				"yearSum": 230.51,
+				"yearMax": 78,
+				"yearMin": 76.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int quan dec mak",
+				"yearSum": 288.3,
+				"yearMax": 73.89,
+				"yearMin": 70.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro marketing",
+				"yearSum": 74.67,
+				"yearMax": 74.67,
+				"yearMin": 74.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cost accting",
+				"yearSum": 301.06,
+				"yearMax": 79.4,
+				"yearMin": 72.93
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "income tax",
+				"yearSum": 215.94,
+				"yearMax": 73.63,
+				"yearMin": 70.55
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "market research",
+				"yearSum": 152.79,
+				"yearMax": 77.31,
+				"yearMin": 75.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "econ entre&innov",
+				"yearSum": 78.47,
+				"yearMax": 78.47,
+				"yearMin": 78.47
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "dsn mtd bus invt",
+				"yearSum": 164.65,
+				"yearMax": 83.12,
+				"yearMin": 81.53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "creativity busns",
+				"yearSum": 86.86,
+				"yearMax": 86.86,
+				"yearMin": 86.86
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "business writing",
+				"yearSum": 1242.06,
+				"yearMax": 83.95,
+				"yearMin": 75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "govt & business",
+				"yearSum": 233.59,
+				"yearMax": 78.48,
+				"yearMin": 76.63
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "busn communicati",
+				"yearSum": 761.57,
+				"yearMax": 78.6,
+				"yearMin": 72.45
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "negotiation",
+				"yearSum": 162,
+				"yearMax": 81.03,
+				"yearMin": 80.97
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mar&intn'l trans",
+				"yearSum": 79.37,
+				"yearMax": 79.37,
+				"yearMin": 79.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "finan acct adv",
+				"yearSum": 76.68,
+				"yearMax": 76.68,
+				"yearMin": 76.68
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "acc mgt ctrl&inc",
+				"yearSum": 154.98,
+				"yearMax": 79.2,
+				"yearMin": 75.78
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fndtls fin acct",
+				"yearSum": 208.32,
+				"yearMax": 70.82,
+				"yearMin": 68.01
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "integ mrktg comm",
+				"yearSum": 79.26,
+				"yearMax": 79.26,
+				"yearMin": 79.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mkt applications",
+				"yearSum": 155.12,
+				"yearMax": 79.28,
+				"yearMin": 75.84
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intl mrkt",
+				"yearSum": 82.64,
+				"yearMax": 82.64,
+				"yearMin": 82.64
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mgrs & acquisitn",
+				"yearSum": 167.81,
+				"yearMax": 84.86,
+				"yearMin": 82.95
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "business finance",
+				"yearSum": 153.48,
+				"yearMax": 78.12,
+				"yearMin": 75.36
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "invest policy",
+				"yearSum": 81.08,
+				"yearMax": 81.08,
+				"yearMin": 81.08
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "risk mgt&fnc eng",
+				"yearSum": 157.73,
+				"yearMax": 80.24,
+				"yearMin": 77.49
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "strategic mangmt",
+				"yearSum": 233.11,
+				"yearMax": 78.67,
+				"yearMin": 76.77
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "new enter devel",
+				"yearSum": 78.61,
+				"yearMax": 78.61,
+				"yearMin": 78.61
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int'l bus mngt",
+				"yearSum": 233.61,
+				"yearMax": 78.48,
+				"yearMin": 76.9
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "stats methlgy i",
+				"yearSum": 80.64,
+				"yearMax": 80.64,
+				"yearMin": 80.64
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "rsrch meth 1",
+				"yearSum": 87.92,
+				"yearMax": 87.92,
+				"yearMin": 87.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fndt conservat'n",
+				"yearSum": 71.76,
+				"yearMax": 71.76,
+				"yearMin": 71.76
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "econ anlys proj",
+				"yearSum": 153.42,
+				"yearMax": 77.81,
+				"yearMin": 75.61
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr sftwr eng",
+				"yearSum": 81.17,
+				"yearMax": 81.17,
+				"yearMin": 81.17
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "func & logic prg",
+				"yearSum": 76.52,
+				"yearMax": 76.52,
+				"yearMin": 76.52
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "machine lrn mine",
+				"yearSum": 82.66,
+				"yearMax": 82.66,
+				"yearMin": 82.66
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv opertng sysm",
+				"yearSum": 73.13,
+				"yearMax": 73.13,
+				"yearMin": 73.13
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr cr writing",
+				"yearSum": 235.91,
+				"yearMax": 79.14,
+				"yearMin": 77.85
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr writ poetry",
+				"yearSum": 76.02,
+				"yearMax": 76.02,
+				"yearMin": 76.02
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "child & yng adlt",
+				"yearSum": 81.36,
+				"yearMax": 81.36,
+				"yearMin": 81.36
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr crtv nonfic",
+				"yearSum": 76.39,
+				"yearMax": 76.39,
+				"yearMin": 76.39
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr wrt screen",
+				"yearSum": 78.56,
+				"yearMax": 78.56,
+				"yearMin": 78.56
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr graph forms",
+				"yearSum": 82.88,
+				"yearMax": 82.88,
+				"yearMin": 82.88
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr writ fictin",
+				"yearSum": 77.75,
+				"yearMax": 77.75,
+				"yearMin": 77.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr writ nw med",
+				"yearSum": 254.5,
+				"yearMax": 85.11,
+				"yearMin": 84.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr writ comdic",
+				"yearSum": 78.48,
+				"yearMax": 78.48,
+				"yearMin": 78.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "thesis",
+				"yearSum": 92.88,
+				"yearMax": 92.88,
+				"yearMin": 92.88
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "elem danish 1",
+				"yearSum": 86.89,
+				"yearMax": 86.89,
+				"yearMin": 86.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int danish 1",
+				"yearSum": 89,
+				"yearMax": 89,
+				"yearMin": 89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "kinder curriclm",
+				"yearSum": 85.9,
+				"yearMax": 85.9,
+				"yearMin": 85.9
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "asmnt spec needs",
+				"yearSum": 92.67,
+				"yearMax": 92.67,
+				"yearMin": 92.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "supp comm sp nds",
+				"yearSum": 84.1,
+				"yearMax": 84.1,
+				"yearMin": 84.1
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prncpls micrecon",
+				"yearSum": 834.45,
+				"yearMax": 74.33,
+				"yearMin": 63.13
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "princpl macrecon",
+				"yearSum": 69.31,
+				"yearMax": 69.31,
+				"yearMin": 69.31
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "microecon policy",
+				"yearSum": 70.94,
+				"yearMax": 70.94,
+				"yearMin": 70.94
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intrm macro anly",
+				"yearSum": 78.15,
+				"yearMax": 78.15,
+				"yearMin": 78.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "poverty&ineqalty",
+				"yearSum": 75.37,
+				"yearMax": 75.37,
+				"yearMin": 75.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "empirical econ",
+				"yearSum": 74.31,
+				"yearMax": 74.31,
+				"yearMin": 74.31
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr empir mthds",
+				"yearSum": 74.2,
+				"yearMax": 74.2,
+				"yearMin": 74.2
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "money & banking",
+				"yearSum": 73.11,
+				"yearMax": 73.11,
+				"yearMin": 73.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "b-c anly&proj ev",
+				"yearSum": 146.55,
+				"yearMax": 78.53,
+				"yearMin": 68.02
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int econ resrch",
+				"yearSum": 78.3,
+				"yearMax": 78.3,
+				"yearMin": 78.3
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "topcs microecon",
+				"yearSum": 79,
+				"yearMax": 79,
+				"yearMin": 79
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "process econ dev",
+				"yearSum": 79.26,
+				"yearMax": 79.26,
+				"yearMin": 79.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "internatl trade",
+				"yearSum": 74.22,
+				"yearMax": 74.22,
+				"yearMin": 74.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "applied econ",
+				"yearSum": 239.79,
+				"yearMax": 80.28,
+				"yearMin": 79.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "honours seminar",
+				"yearSum": 85.73,
+				"yearMax": 85.73,
+				"yearMin": 85.73
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "macro economics",
+				"yearSum": 86.1,
+				"yearMax": 86.1,
+				"yearMin": 86.1
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "spc tpcs macroec",
+				"yearSum": 95,
+				"yearMax": 95,
+				"yearMin": 95
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "math for econmic",
+				"yearSum": 83.36,
+				"yearMax": 83.36,
+				"yearMin": 83.36
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "econometric meth",
+				"yearSum": 85.43,
+				"yearMax": 85.43,
+				"yearMin": 85.43
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "music education",
+				"yearSum": 89.11,
+				"yearMax": 89.11,
+				"yearMin": 89.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "thry&rs soc cont",
+				"yearSum": 93,
+				"yearMax": 93,
+				"yearMin": 93
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "res tch & lrn sc",
+				"yearSum": 84.29,
+				"yearMax": 84.29,
+				"yearMin": 84.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "curric iss&thry",
+				"yearSum": 91.78,
+				"yearMax": 91.78,
+				"yearMin": 91.78
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "rsc trd edu admn",
+				"yearSum": 173.01,
+				"yearMax": 86.76,
+				"yearMin": 86.25
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fnds ad lrng ed",
+				"yearSum": 88.57,
+				"yearMax": 88.57,
+				"yearMin": 88.57
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "org&admin hi edu",
+				"yearSum": 87.25,
+				"yearMax": 87.25,
+				"yearMin": 87.25
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adu edu pro",
+				"yearSum": 90,
+				"yearMax": 90,
+				"yearMin": 90
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ldrshp educ org",
+				"yearSum": 89.4,
+				"yearMax": 89.4,
+				"yearMin": 89.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "tcher union educ",
+				"yearSum": 87.14,
+				"yearMax": 87.14,
+				"yearMin": 87.14
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "educ theories",
+				"yearSum": 89.23,
+				"yearMax": 89.23,
+				"yearMin": 89.23
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "res mthd in educ",
+				"yearSum": 180.19,
+				"yearMax": 94.75,
+				"yearMin": 85.44
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grn nanoelec dev",
+				"yearSum": 86.7,
+				"yearMax": 86.7,
+				"yearMin": 86.7
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "wireless com sys",
+				"yearSum": 78,
+				"yearMax": 78,
+				"yearMin": 78
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mic&nano fab tec",
+				"yearSum": 80,
+				"yearMax": 80,
+				"yearMin": 80
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "masc thesis",
+				"yearSum": 88.29,
+				"yearMax": 88.29,
+				"yearMin": 88.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "appl el & elmech",
+				"yearSum": 70.68,
+				"yearMax": 70.68,
+				"yearMin": 70.68
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "envr des stdio i",
+				"yearSum": 81.23,
+				"yearMax": 81.23,
+				"yearMin": 81.23
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "dsg, med&rep",
+				"yearSum": 84.1,
+				"yearMax": 84.1,
+				"yearMin": 84.1
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "env desn std iii",
+				"yearSum": 85.39,
+				"yearMax": 85.39,
+				"yearMin": 85.39
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "read, write lit",
+				"yearSum": 296.02,
+				"yearMax": 77.74,
+				"yearMin": 70.97
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro literature",
+				"yearSum": 359.76,
+				"yearMax": 72.95,
+				"yearMin": 70.35
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro nonfiction",
+				"yearSum": 70.89,
+				"yearMax": 70.89,
+				"yearMin": 70.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "univrsty writing",
+				"yearSum": 3111.85,
+				"yearMax": 78.6,
+				"yearMin": 63.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "brit lit 18c-21c",
+				"yearSum": 72.83,
+				"yearMax": 72.83,
+				"yearMin": 72.83
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lit in canada",
+				"yearSum": 73.37,
+				"yearMax": 73.37,
+				"yearMin": 73.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lit in u.s.a.",
+				"yearSum": 76.67,
+				"yearMax": 76.67,
+				"yearMin": 76.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "poetry",
+				"yearSum": 79.43,
+				"yearMax": 79.43,
+				"yearMin": 79.43
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "indigenous lits",
+				"yearSum": 74.37,
+				"yearMax": 74.37,
+				"yearMin": 74.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grammar & usage",
+				"yearSum": 83.03,
+				"yearMax": 83.03,
+				"yearMin": 83.03
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "engl structure 2",
+				"yearSum": 78.11,
+				"yearMax": 78.11,
+				"yearMin": 78.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "18c genre",
+				"yearSum": 79.48,
+				"yearMax": 79.48,
+				"yearMin": 79.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "19c genre",
+				"yearSum": 73.14,
+				"yearMax": 73.14,
+				"yearMin": 73.14
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "major seminr lit",
+				"yearSum": 316.27,
+				"yearMax": 81.93,
+				"yearMin": 74.38
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr envrmnt sci",
+				"yearSum": 81.65,
+				"yearMax": 81.65,
+				"yearMin": 81.65
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lab expl earth",
+				"yearSum": 435.03,
+				"yearMax": 90.15,
+				"yearMin": 80.08
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "catastroph earth",
+				"yearSum": 75.4,
+				"yearMax": 75.4,
+				"yearMin": 75.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "earth&planet sci",
+				"yearSum": 73.58,
+				"yearMax": 73.58,
+				"yearMin": 73.58
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro mineralogy",
+				"yearSum": 68.55,
+				"yearMax": 68.55,
+				"yearMin": 68.55
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "igneous petrolgy",
+				"yearSum": 74.49,
+				"yearMax": 74.49,
+				"yearMin": 74.49
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grdwater hydrlgy",
+				"yearSum": 75.32,
+				"yearMax": 75.32,
+				"yearMin": 75.32
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr minrl depst",
+				"yearSum": 75.75,
+				"yearMax": 75.75,
+				"yearMin": 75.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "glbl climat chng",
+				"yearSum": 76.75,
+				"yearMax": 76.75,
+				"yearMin": 76.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "env,geotech i",
+				"yearSum": 80.44,
+				"yearMax": 80.44,
+				"yearMin": 80.44
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "anl time series",
+				"yearSum": 68.23,
+				"yearMax": 68.23,
+				"yearMin": 68.23
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "phys earth&plnts",
+				"yearSum": 86.39,
+				"yearMax": 86.39,
+				"yearMin": 86.39
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv grdwtr hydgy",
+				"yearSum": 80.77,
+				"yearMax": 80.77,
+				"yearMin": 80.77
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro excp child",
+				"yearSum": 88.92,
+				"yearMax": 88.92,
+				"yearMin": 88.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lrn'g disablties",
+				"yearSum": 88.36,
+				"yearMax": 88.36,
+				"yearMin": 88.36
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "incl bl vis-imp",
+				"yearSum": 88.12,
+				"yearMax": 88.12,
+				"yearMin": 88.12
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ed st dvl ds inc",
+				"yearSum": 185.37,
+				"yearMax": 93.65,
+				"yearMin": 91.72
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "typ atyp inf/ch",
+				"yearSum": 93.9,
+				"yearMax": 93.9,
+				"yearMin": 93.9
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "assess lrn diffi",
+				"yearSum": 92.3,
+				"yearMax": 92.3,
+				"yearMin": 92.3
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prg child sp lrn",
+				"yearSum": 91.33,
+				"yearMax": 91.33,
+				"yearMin": 91.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "surv bhvr dis ch",
+				"yearSum": 92.91,
+				"yearMax": 92.91,
+				"yearMin": 92.91
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "educ stds autism",
+				"yearSum": 182.16,
+				"yearMax": 91.57,
+				"yearMin": 90.59
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr stat rs edu",
+				"yearSum": 84.18,
+				"yearMax": 84.18,
+				"yearMin": 84.18
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "hn dev, lrn, cul",
+				"yearSum": 92.22,
+				"yearMax": 92.22,
+				"yearMin": 92.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "crit spec ed",
+				"yearSum": 92.36,
+				"yearMax": 92.36,
+				"yearMin": 92.36
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prin behav anlys",
+				"yearSum": 83.64,
+				"yearMax": 83.64,
+				"yearMin": 83.64
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "exp des anl ed",
+				"yearSum": 190.19,
+				"yearMax": 95.9,
+				"yearMin": 94.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "qlt rsrch mthd",
+				"yearSum": 86.33,
+				"yearMax": 86.33,
+				"yearMin": 86.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "appl lear theor",
+				"yearSum": 180.36,
+				"yearMax": 90.86,
+				"yearMin": 89.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "indig, tech&ed",
+				"yearSum": 95.32,
+				"yearMax": 95.32,
+				"yearMin": 95.32
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ventr learn tech",
+				"yearSum": 84.06,
+				"yearMax": 84.06,
+				"yearMin": 84.06
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr hst flm prd",
+				"yearSum": 73.85,
+				"yearMax": 73.85,
+				"yearMin": 73.85
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prodcing film&tv",
+				"yearSum": 80.53,
+				"yearMax": 80.53,
+				"yearMin": 80.53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv doc dev&prod",
+				"yearSum": 81.11,
+				"yearMax": 81.11,
+				"yearMin": 81.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro film stdy",
+				"yearSum": 79.74,
+				"yearMax": 79.74,
+				"yearMin": 79.74
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "early cinema",
+				"yearSum": 71.11,
+				"yearMax": 71.11,
+				"yearMin": 71.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "hollywood cinema",
+				"yearSum": 73.03,
+				"yearMax": 73.03,
+				"yearMin": 73.03
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "stdy genre/perio",
+				"yearSum": 74.21,
+				"yearMax": 74.21,
+				"yearMin": 74.21
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "maj & hon semin",
+				"yearSum": 83.64,
+				"yearMax": 83.64,
+				"yearMin": 83.64
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fmly human dvlpm",
+				"yearSum": 282.38,
+				"yearMax": 72.13,
+				"yearMin": 69.06
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "parent-child rel",
+				"yearSum": 72.92,
+				"yearMax": 72.92,
+				"yearMin": 72.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "human sexuality",
+				"yearSum": 72.22,
+				"yearMax": 72.22,
+				"yearMin": 72.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intmed salish i",
+				"yearSum": 87.5,
+				"yearMax": 87.5,
+				"yearMin": 87.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "nutr conc & cont",
+				"yearSum": 74.78,
+				"yearMax": 74.78,
+				"yearMin": 74.78
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "food analysis",
+				"yearSum": 77.63,
+				"yearMax": 77.63,
+				"yearMin": 77.63
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fnh busns concep",
+				"yearSum": 84.09,
+				"yearMax": 84.09,
+				"yearMin": 84.09
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fdn ntrn care i",
+				"yearSum": 84.82,
+				"yearMax": 84.82,
+				"yearMin": 84.82
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "advances fd sci",
+				"yearSum": 82.07,
+				"yearMax": 82.07,
+				"yearMin": 82.07
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fnd agr-food bsn",
+				"yearSum": 84.45,
+				"yearMax": 84.45,
+				"yearMin": 84.45
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv food anlysis",
+				"yearSum": 87.09,
+				"yearMax": 87.09,
+				"yearMin": 87.09
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv food chemist",
+				"yearSum": 81.5,
+				"yearMax": 81.5,
+				"yearMin": 81.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intl fd law&regs",
+				"yearSum": 82.65,
+				"yearMax": 82.65,
+				"yearMin": 82.65
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "anl mthd frst hy",
+				"yearSum": 61.53,
+				"yearMax": 61.53,
+				"yearMin": 61.53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "econ, cont, fina",
+				"yearSum": 83.6,
+				"yearMax": 83.6,
+				"yearMin": 83.6
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "forstry machines",
+				"yearSum": 74.86,
+				"yearMax": 74.86,
+				"yearMin": 74.86
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sm bus man agri",
+				"yearSum": 75.33,
+				"yearMax": 75.33,
+				"yearMin": 75.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "appld econometrc",
+				"yearSum": 78.93,
+				"yearMax": 78.93,
+				"yearMin": 78.93
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "beginner fren i",
+				"yearSum": 752.74,
+				"yearMax": 78.11,
+				"yearMin": 71.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intermed fren 1",
+				"yearSum": 75.85,
+				"yearMax": 75.85,
+				"yearMin": 75.85
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fren lang&lit i",
+				"yearSum": 678.44,
+				"yearMax": 84.2,
+				"yearMin": 70.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fr lang&style i",
+				"yearSum": 218.49,
+				"yearMax": 76.94,
+				"yearMin": 68
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intrd app fren i",
+				"yearSum": 81.88,
+				"yearMax": 81.88,
+				"yearMin": 81.88
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fr prc nnspec i",
+				"yearSum": 225,
+				"yearMax": 83,
+				"yearMin": 70
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fr lit in trn ii",
+				"yearSum": 76.23,
+				"yearMax": 76.23,
+				"yearMin": 76.23
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "french grammar",
+				"yearSum": 74.35,
+				"yearMax": 74.35,
+				"yearMin": 74.35
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "advanced comp",
+				"yearSum": 81.84,
+				"yearMax": 81.84,
+				"yearMin": 81.84
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr fren ling",
+				"yearSum": 77.04,
+				"yearMax": 77.04,
+				"yearMin": 77.04
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sustain forests",
+				"yearSum": 82.45,
+				"yearMax": 82.45,
+				"yearMin": 82.45
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "forest ecology",
+				"yearSum": 75.68,
+				"yearMax": 75.68,
+				"yearMin": 75.68
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr biometrics",
+				"yearSum": 154.65,
+				"yearMax": 79.71,
+				"yearMin": 74.94
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "wtrshed hydro",
+				"yearSum": 64.79,
+				"yearMax": 64.79,
+				"yearMin": 64.79
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "for wildlif ecol",
+				"yearSum": 74.58,
+				"yearMax": 74.58,
+				"yearMin": 74.58
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sust frst policy",
+				"yearSum": 77.09,
+				"yearMax": 77.09,
+				"yearMin": 77.09
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv biometrics",
+				"yearSum": 77.36,
+				"yearMax": 77.36,
+				"yearMin": 77.36
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "remote sensing",
+				"yearSum": 72.11,
+				"yearMax": 72.11,
+				"yearMin": 72.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "graduating essay",
+				"yearSum": 79.7,
+				"yearMax": 79.7,
+				"yearMin": 79.7
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "frsts & society",
+				"yearSum": 88.75,
+				"yearMax": 88.75,
+				"yearMin": 88.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "for & env policy",
+				"yearSum": 85.56,
+				"yearMax": 85.56,
+				"yearMin": 85.56
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "tech comm skills",
+				"yearSum": 177.27,
+				"yearMax": 88.87,
+				"yearMin": 88.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "forestry in b.c.",
+				"yearSum": 85.07,
+				"yearMax": 85.07,
+				"yearMin": 85.07
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lnd info acq&anl",
+				"yearSum": 83.55,
+				"yearMax": 83.55,
+				"yearMin": 83.55
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int biometeorlgy",
+				"yearSum": 73.11,
+				"yearMax": 73.11,
+				"yearMin": 73.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr biogeogrphy",
+				"yearSum": 73.73,
+				"yearMax": 73.73,
+				"yearMin": 73.73
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "geog inform sci",
+				"yearSum": 73.7,
+				"yearMax": 73.7,
+				"yearMin": 73.7
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "micro wthr&clim",
+				"yearSum": 73.41,
+				"yearMax": 73.41,
+				"yearMin": 73.41
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "quatrny&app geo",
+				"yearSum": 77.73,
+				"yearMax": 77.73,
+				"yearMin": 77.73
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "geopolitics",
+				"yearSum": 71.32,
+				"yearMax": 71.32,
+				"yearMin": 71.32
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "envir & sust",
+				"yearSum": 72.21,
+				"yearMax": 72.21,
+				"yearMin": 72.21
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr poli geog",
+				"yearSum": 74.66,
+				"yearMax": 74.66,
+				"yearMin": 74.66
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "urban geog",
+				"yearSum": 75.8,
+				"yearMax": 75.8,
+				"yearMin": 75.8
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "glbl, city, regn",
+				"yearSum": 74.46,
+				"yearMax": 74.46,
+				"yearMin": 74.46
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "water mgmt",
+				"yearSum": 79.33,
+				"yearMax": 79.33,
+				"yearMin": 79.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "begin germ i",
+				"yearSum": 1023.23,
+				"yearMax": 87.79,
+				"yearMin": 83.81
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "begin germ 2",
+				"yearSum": 80.95,
+				"yearMax": 80.95,
+				"yearMin": 80.95
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "inter germ i",
+				"yearSum": 249.27,
+				"yearMax": 88.04,
+				"yearMin": 79.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "inter germ iii",
+				"yearSum": 156.39,
+				"yearMax": 81.5,
+				"yearMin": 74.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grm lit 1900-45",
+				"yearSum": 160.66,
+				"yearMax": 84.11,
+				"yearMin": 76.55
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grm lit pst 1945",
+				"yearSum": 84.08,
+				"yearMax": 84.08,
+				"yearMin": 84.08
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "germ translation",
+				"yearSum": 79.87,
+				"yearMax": 79.87,
+				"yearMin": 79.87
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv germ",
+				"yearSum": 86.25,
+				"yearMax": 86.25,
+				"yearMin": 86.25
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "measr data anlys",
+				"yearSum": 88.92,
+				"yearMax": 88.92,
+				"yearMin": 88.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "public managemnt",
+				"yearSum": 80.16,
+				"yearMax": 80.16,
+				"yearMin": 80.16
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "2yr anc greek i",
+				"yearSum": 75.4,
+				"yearMax": 75.4,
+				"yearMin": 75.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int anc grek prs",
+				"yearSum": 80.71,
+				"yearMax": 80.71,
+				"yearMin": 80.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "thinking gender",
+				"yearSum": 158.51,
+				"yearMax": 79.46,
+				"yearMin": 79.05
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "gndr&indg can",
+				"yearSum": 75.25,
+				"yearMax": 75.25,
+				"yearMin": 75.25
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "grs&pop cultr",
+				"yearSum": 83.09,
+				"yearMax": 83.09,
+				"yearMin": 83.09
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "issus gndr&hlth",
+				"yearSum": 83.64,
+				"yearMax": 83.64,
+				"yearMin": 83.64
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv res sem wmst",
+				"yearSum": 81.93,
+				"yearMax": 81.93,
+				"yearMin": 81.93
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intmd bib hebr 1",
+				"yearSum": 78,
+				"yearMax": 78,
+				"yearMin": 78
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "coast terr esyst",
+				"yearSum": 86.63,
+				"yearMax": 86.63,
+				"yearMin": 86.63
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "bio dyn mar-ter",
+				"yearSum": 80.42,
+				"yearMax": 80.42,
+				"yearMin": 80.42
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "islnd wild mgmt",
+				"yearSum": 95.26,
+				"yearMax": 95.26,
+				"yearMin": 95.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sys resrc mgmt",
+				"yearSum": 85.26,
+				"yearMax": 85.26,
+				"yearMin": 85.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "eco-based mgmt",
+				"yearSum": 85.26,
+				"yearMax": 85.26,
+				"yearMin": 85.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "globl  envr hist",
+				"yearSum": 73.63,
+				"yearMax": 73.63,
+				"yearMin": 73.63
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "hist of india",
+				"yearSum": 72.11,
+				"yearMax": 72.11,
+				"yearMin": 72.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "brit emp to 1850",
+				"yearSum": 68.8,
+				"yearMax": 68.8,
+				"yearMin": 68.8
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "early 20c brit",
+				"yearSum": 71.55,
+				"yearMax": 71.55,
+				"yearMin": 71.55
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "inventing canada",
+				"yearSum": 73.23,
+				"yearMax": 73.23,
+				"yearMin": 73.23
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "canada 1896-1945",
+				"yearSum": 71.17,
+				"yearMax": 71.17,
+				"yearMin": 71.17
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "us 1945 - presnt",
+				"yearSum": 75.45,
+				"yearMax": 75.45,
+				"yearMin": 75.45
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "eur ear mid-ages",
+				"yearSum": 75.65,
+				"yearMax": 75.65,
+				"yearMin": 75.65
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "renssance europe",
+				"yearSum": 72.95,
+				"yearMax": 72.95,
+				"yearMin": 72.95
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "us forn reltions",
+				"yearSum": 77.87,
+				"yearMax": 77.87,
+				"yearMin": 77.87
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cdn crim&punish",
+				"yearSum": 69.88,
+				"yearMax": 69.88,
+				"yearMin": 69.88
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "laso mid ages",
+				"yearSum": 72.46,
+				"yearMax": 72.46,
+				"yearMin": 72.46
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ma research sem",
+				"yearSum": 86.25,
+				"yearMax": 86.25,
+				"yearMin": 86.25
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "tech entreprenr",
+				"yearSum": 83.92,
+				"yearMax": 83.92,
+				"yearMin": 83.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "pipeline eng",
+				"yearSum": 78.97,
+				"yearMax": 78.97,
+				"yearMin": 78.97
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ethical iss scie",
+				"yearSum": 81.26,
+				"yearMax": 81.26,
+				"yearMin": 81.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "1st yr italian i",
+				"yearSum": 547.27,
+				"yearMax": 80.67,
+				"yearMin": 74.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "2nd-year ital i",
+				"yearSum": 143.8,
+				"yearMax": 73.6,
+				"yearMin": 70.2
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "3rd year ital i",
+				"yearSum": 81.15,
+				"yearMax": 81.15,
+				"yearMin": 81.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "advanced ital i",
+				"yearSum": 89.5,
+				"yearMax": 89.5,
+				"yearMin": 89.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr ital cult i",
+				"yearSum": 76.15,
+				"yearMax": 76.15,
+				"yearMin": 76.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "italian fascism",
+				"yearSum": 75.84,
+				"yearMax": 75.84,
+				"yearMin": 75.84
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cinema: neoreal",
+				"yearSum": 77.89,
+				"yearMax": 77.89,
+				"yearMin": 77.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "begin japn ib",
+				"yearSum": 212.7,
+				"yearMax": 71.67,
+				"yearMin": 70.41
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "active health",
+				"yearSum": 224.96,
+				"yearMax": 75.77,
+				"yearMin": 74.46
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "high perf cond",
+				"yearSum": 161.52,
+				"yearMax": 82.04,
+				"yearMin": 79.48
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "spt, peace, cnfl",
+				"yearSum": 78.66,
+				"yearMax": 78.66,
+				"yearMin": 78.66
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fndtns coaching",
+				"yearSum": 77.85,
+				"yearMax": 77.85,
+				"yearMin": 77.85
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "nrmscl intg hm m",
+				"yearSum": 299.59,
+				"yearMax": 76.63,
+				"yearMin": 72.97
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intclt hlth&phys",
+				"yearSum": 87.62,
+				"yearMax": 87.62,
+				"yearMin": 87.62
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "spec tpcs kin",
+				"yearSum": 85.67,
+				"yearMax": 85.67,
+				"yearMin": 85.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "bioenrgtc ph act",
+				"yearSum": 90,
+				"yearMax": 90,
+				"yearMin": 90
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prfrmnc planning",
+				"yearSum": 81.56,
+				"yearMax": 81.56,
+				"yearMin": 81.56
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "read:korn tpcs 1",
+				"yearSum": 73.38,
+				"yearMax": 73.38,
+				"yearMin": 73.38
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "doc proseminar",
+				"yearSum": 86.33,
+				"yearMax": 86.33,
+				"yearMin": 86.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "site analys 2",
+				"yearSum": 78.83,
+				"yearMax": 78.83,
+				"yearMin": 78.83
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "la dsgn std i",
+				"yearSum": 83.46,
+				"yearMax": 83.46,
+				"yearMin": 83.46
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "la dsn std iv",
+				"yearSum": 337.42,
+				"yearMax": 86.64,
+				"yearMin": 83.13
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "la dsn std v",
+				"yearSum": 260.21,
+				"yearMax": 88,
+				"yearMin": 85.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "larc history",
+				"yearSum": 82.32,
+				"yearMax": 82.32,
+				"yearMin": 82.32
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "landscp tech ii",
+				"yearSum": 84.69,
+				"yearMax": 84.69,
+				"yearMin": 84.69
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "site analys&plan",
+				"yearSum": 83.38,
+				"yearMax": 83.38,
+				"yearMin": 83.38
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "1yr latin i",
+				"yearSum": 218.74,
+				"yearMax": 76.82,
+				"yearMin": 68.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "2yr latin i",
+				"yearSum": 135.78,
+				"yearMax": 75.11,
+				"yearMin": 60.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "in land food com",
+				"yearSum": 143.32,
+				"yearMax": 73.36,
+				"yearMin": 69.96
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "schol writ&argue",
+				"yearSum": 73,
+				"yearMax": 73,
+				"yearMin": 73
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lnd,fod&comm i",
+				"yearSum": 71.13,
+				"yearMax": 71.13,
+				"yearMin": 71.13
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "land food comm 2",
+				"yearSum": 78.75,
+				"yearMax": 78.75,
+				"yearMin": 78.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "select libr res",
+				"yearSum": 165.61,
+				"yearMax": 83.24,
+				"yearMin": 82.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "info org mgmt",
+				"yearSum": 85.46,
+				"yearMax": 85.46,
+				"yearMin": 85.46
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "human-infrmation",
+				"yearSum": 84.56,
+				"yearMax": 84.56,
+				"yearMin": 84.56
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "meths of resrch",
+				"yearSum": 83.14,
+				"yearMax": 83.14,
+				"yearMin": 83.14
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "info practices",
+				"yearSum": 83.53,
+				"yearMax": 83.53,
+				"yearMin": 83.53
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "resdesc knoworg",
+				"yearSum": 83.33,
+				"yearMax": 83.33,
+				"yearMin": 83.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "catlg & class",
+				"yearSum": 86.21,
+				"yearMax": 86.21,
+				"yearMin": 86.21
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "serv for chld",
+				"yearSum": 91.63,
+				"yearMax": 91.63,
+				"yearMin": 91.63
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "instructnl role",
+				"yearSum": 85.31,
+				"yearMax": 85.31,
+				"yearMin": 85.31
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "database design",
+				"yearSum": 91.23,
+				"yearMax": 91.23,
+				"yearMin": 91.23
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "dgtl libraries",
+				"yearSum": 91.24,
+				"yearMax": 91.24,
+				"yearMin": 91.24
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "directed study",
+				"yearSum": 87.5,
+				"yearMax": 87.5,
+				"yearMin": 87.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr lang&ling",
+				"yearSum": 149.06,
+				"yearMax": 76.5,
+				"yearMin": 72.56
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lang acquisition",
+				"yearSum": 74.49,
+				"yearMax": 74.49,
+				"yearMin": 74.49
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "stdy phonology",
+				"yearSum": 73.15,
+				"yearMax": 73.15,
+				"yearMin": 73.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "acq syntax",
+				"yearSum": 82.92,
+				"yearMax": 82.92,
+				"yearMin": 82.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "phon thry&anl",
+				"yearSum": 87.4,
+				"yearMax": 87.4,
+				"yearMin": 87.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro acad writ",
+				"yearSum": 1253.57,
+				"yearMax": 78.38,
+				"yearMin": 51.14
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "images in texts",
+				"yearSum": 79.4,
+				"yearMax": 79.4,
+				"yearMin": 79.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "soc proc incl/ex",
+				"yearSum": 78.79,
+				"yearMax": 78.79,
+				"yearMin": 78.79
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "lang communites",
+				"yearSum": 156.4,
+				"yearMax": 78.84,
+				"yearMin": 77.56
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "trans globe soc",
+				"yearSum": 78.6,
+				"yearMax": 78.6,
+				"yearMin": 78.6
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "world englishes",
+				"yearSum": 143,
+				"yearMax": 72.33,
+				"yearMin": 70.67
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr tch ch lit",
+				"yearSum": 85.08,
+				"yearMax": 85.08,
+				"yearMin": 85.08
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "disc lit int-sec",
+				"yearSum": 80.89,
+				"yearMax": 80.89,
+				"yearMin": 80.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sch lrc prog",
+				"yearSum": 89.47,
+				"yearMax": 89.47,
+				"yearMin": 89.47
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "2nd lang assess: c&e app",
+				"yearSum": 86.86,
+				"yearMax": 86.86,
+				"yearMin": 86.86
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "thr lng&lit rsrc",
+				"yearSum": 93.2,
+				"yearMax": 93.2,
+				"yearMin": 93.2
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "df calc ap ph sc",
+				"yearSum": 467.4,
+				"yearMax": 71.06,
+				"yearMin": 60.9
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "df calc app lf s",
+				"yearSum": 426.51,
+				"yearMax": 74.86,
+				"yearMin": 65.16
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "dff calc ap c&ss",
+				"yearSum": 400.82,
+				"yearMax": 70.07,
+				"yearMin": 64.03
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "differ calculus",
+				"yearSum": 70.6,
+				"yearMax": 70.6,
+				"yearMin": 70.6
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "dif calc phys ap",
+				"yearSum": 181.11,
+				"yearMax": 61.15,
+				"yearMin": 59.59
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "calc socsci comm",
+				"yearSum": 124.17,
+				"yearMax": 62.34,
+				"yearMin": 61.83
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "calculus survey",
+				"yearSum": 67.66,
+				"yearMax": 67.66,
+				"yearMin": 67.66
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "calculus 3",
+				"yearSum": 462.75,
+				"yearMax": 69.31,
+				"yearMin": 63.69
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "elem diff eq i",
+				"yearSum": 203.26,
+				"yearMax": 70,
+				"yearMin": 65.04
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mltvar&vctr calc",
+				"yearSum": 74.65,
+				"yearMax": 74.65,
+				"yearMin": 74.65
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "multivrbl calc",
+				"yearSum": 295.9,
+				"yearMax": 75.85,
+				"yearMin": 71.66
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ord diff equtns",
+				"yearSum": 216.46,
+				"yearMax": 84.54,
+				"yearMin": 64.79
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "diff equations",
+				"yearSum": 67.92,
+				"yearMax": 67.92,
+				"yearMin": 67.92
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "partl diff equat",
+				"yearSum": 132.25,
+				"yearMax": 75.99,
+				"yearMin": 56.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr number thry",
+				"yearSum": 67.03,
+				"yearMax": 67.03,
+				"yearMin": 67.03
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "diff equations 2",
+				"yearSum": 134,
+				"yearMax": 69.97,
+				"yearMin": 64.03
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "real variabls i",
+				"yearSum": 139.42,
+				"yearMax": 70.81,
+				"yearMin": 68.61
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "num mthds dff eq",
+				"yearSum": 78.66,
+				"yearMax": 78.66,
+				"yearMin": 78.66
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "var & aprx mtds",
+				"yearSum": 79.22,
+				"yearMax": 79.22,
+				"yearMin": 79.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "probability",
+				"yearSum": 80.39,
+				"yearMax": 80.39,
+				"yearMin": 80.39
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "real analysis i",
+				"yearSum": 79.22,
+				"yearMax": 79.22,
+				"yearMin": 79.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "flds&galois thry",
+				"yearSum": 80.8,
+				"yearMax": 80.8,
+				"yearMin": 80.8
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr mod diff ge",
+				"yearSum": 67.38,
+				"yearMax": 67.38,
+				"yearMin": 67.38
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "number theory",
+				"yearSum": 79.71,
+				"yearMax": 79.71,
+				"yearMin": 79.71
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "complex analysis",
+				"yearSum": 86,
+				"yearMax": 86,
+				"yearMin": 86
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "asymp&prtb mthds",
+				"yearSum": 87.8,
+				"yearMax": 87.8,
+				"yearMin": 87.8
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "discrete math",
+				"yearSum": 79.17,
+				"yearMax": 79.17,
+				"yearMin": 79.17
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "meas thry&integr",
+				"yearSum": 87.8,
+				"yearMax": 87.8,
+				"yearMin": 87.8
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "complex analy",
+				"yearSum": 93.2,
+				"yearMax": 93.2,
+				"yearMin": 93.2
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "diff geometry i",
+				"yearSum": 97.25,
+				"yearMax": 97.25,
+				"yearMin": 97.25
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "probability i",
+				"yearSum": 88.5,
+				"yearMax": 88.5,
+				"yearMin": 88.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mthds asymp anal",
+				"yearSum": 89.38,
+				"yearMax": 89.38,
+				"yearMin": 89.38
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "humn genom&genet",
+				"yearSum": 80.91,
+				"yearMax": 80.91,
+				"yearMin": 80.91
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv hum mole gen",
+				"yearSum": 91.83,
+				"yearMax": 91.83,
+				"yearMin": 91.83
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "food microbi lab",
+				"yearSum": 87.26,
+				"yearMax": 87.26,
+				"yearMin": 87.26
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "birth meaning",
+				"yearSum": 89.76,
+				"yearMax": 89.76,
+				"yearMin": 89.76
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "appl hlth serv",
+				"yearSum": 86,
+				"yearMax": 86,
+				"yearMin": 86
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ethics mtrnycare",
+				"yearSum": 91.5,
+				"yearMax": 91.5,
+				"yearMin": 91.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "clinical skills",
+				"yearSum": 91.79,
+				"yearMax": 91.79,
+				"yearMin": 91.79
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "eng econ",
+				"yearSum": 83.12,
+				"yearMax": 83.12,
+				"yearMin": 83.12
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "rock mech",
+				"yearSum": 75.33,
+				"yearMax": 75.33,
+				"yearMin": 75.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ind auto rob",
+				"yearSum": 70.45,
+				"yearMax": 70.45,
+				"yearMin": 70.45
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "coal prep tech",
+				"yearSum": 82,
+				"yearMax": 82,
+				"yearMin": 82
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "env tech iss",
+				"yearSum": 85.11,
+				"yearMax": 85.11,
+				"yearMin": 85.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "mdl indstrl syst",
+				"yearSum": 83.5,
+				"yearMax": 83.5,
+				"yearMin": 83.5
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "eng proj",
+				"yearSum": 88.75,
+				"yearMax": 88.75,
+				"yearMin": 88.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "seminar",
+				"yearSum": 87.75,
+				"yearMax": 87.75,
+				"yearMin": 87.75
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "coat&surf modfcn",
+				"yearSum": 77.44,
+				"yearMax": 77.44,
+				"yearMin": 77.44
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "monitor & optimz",
+				"yearSum": 80.89,
+				"yearMax": 80.89,
+				"yearMin": 80.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "weld & join mtrl",
+				"yearSum": 80.17,
+				"yearMax": 80.17,
+				"yearMin": 80.17
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "prnc muscl form",
+				"yearSum": 75.15,
+				"yearMax": 75.15,
+				"yearMin": 75.15
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cmp&anl ap p ton",
+				"yearSum": 72,
+				"yearMax": 72,
+				"yearMin": 72
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "instrumentation",
+				"yearSum": 81.19,
+				"yearMax": 81.19,
+				"yearMin": 81.19
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "conducting",
+				"yearSum": 87.73,
+				"yearMax": 87.73,
+				"yearMin": 87.73
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "hist poplr music",
+				"yearSum": 93.45,
+				"yearMax": 93.45,
+				"yearMin": 93.45
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "int ethnmuscolgy",
+				"yearSum": 84.33,
+				"yearMax": 84.33,
+				"yearMin": 84.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "neast&egypt arch",
+				"yearSum": 66.33,
+				"yearMax": 66.33,
+				"yearMin": 66.33
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fndtn nurs pract",
+				"yearSum": 80.61,
+				"yearMax": 80.61,
+				"yearMin": 80.61
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adults & famlies",
+				"yearSum": 79.01,
+				"yearMax": 79.01,
+				"yearMin": 79.01
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "childbring women",
+				"yearSum": 163.85,
+				"yearMax": 83.05,
+				"yearMin": 80.8
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "infnt chld youth",
+				"yearSum": 166.15,
+				"yearMax": 83.26,
+				"yearMin": 82.89
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adlt mntl illnss",
+				"yearSum": 169.87,
+				"yearMax": 85.5,
+				"yearMin": 84.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "commnty & popltn",
+				"yearSum": 162.28,
+				"yearMax": 81.65,
+				"yearMin": 80.63
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adlts & families",
+				"yearSum": 75.9,
+				"yearMax": 75.9,
+				"yearMin": 75.9
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "practice praxis",
+				"yearSum": 78.57,
+				"yearMax": 78.57,
+				"yearMin": 78.57
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "ldrshp ethcs pol",
+				"yearSum": 89.46,
+				"yearMax": 89.46,
+				"yearMin": 89.46
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "rsrch evidence",
+				"yearSum": 84.86,
+				"yearMax": 84.86,
+				"yearMin": 84.86
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "pthophysiol proc",
+				"yearSum": 89.6,
+				"yearMax": 89.6,
+				"yearMin": 89.6
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv hlth assess",
+				"yearSum": 93.4,
+				"yearMax": 93.4,
+				"yearMin": 93.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "fndtns nurs prac",
+				"yearSum": 83.43,
+				"yearMax": 83.43,
+				"yearMin": 83.43
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "quant mtds&anyl",
+				"yearSum": 82.22,
+				"yearMax": 82.22,
+				"yearMin": 82.22
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "eth&profl issues",
+				"yearSum": 96.73,
+				"yearMax": 96.73,
+				"yearMin": 96.73
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "drugs & society",
+				"yearSum": 78.62,
+				"yearMax": 78.62,
+				"yearMin": 78.62
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "rnl bs drug ther",
+				"yearSum": 81.29,
+				"yearMax": 81.29,
+				"yearMin": 81.29
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "admn of injectns",
+				"yearSum": 92.66,
+				"yearMax": 92.66,
+				"yearMin": 92.66
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "drug safety",
+				"yearSum": 91.07,
+				"yearMax": 91.07,
+				"yearMin": 91.07
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "envirn&cell toxi",
+				"yearSum": 82.13,
+				"yearMax": 82.13,
+				"yearMin": 82.13
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "phar care aborig",
+				"yearSum": 91.63,
+				"yearMax": 91.63,
+				"yearMin": 91.63
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "nat hlth prodcts",
+				"yearSum": 84.51,
+				"yearMax": 84.51,
+				"yearMin": 84.51
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cs phar sci iv",
+				"yearSum": 82.35,
+				"yearMax": 82.35,
+				"yearMin": 82.35
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "adv conc pharmac",
+				"yearSum": 88.7,
+				"yearMax": 88.7,
+				"yearMin": 88.7
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro philosophy",
+				"yearSum": 147.74,
+				"yearMax": 76.01,
+				"yearMin": 71.73
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "directed reading",
+				"yearSum": 70,
+				"yearMax": 70,
+				"yearMin": 70
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "path for pt 1",
+				"yearSum": 87.54,
+				"yearMax": 87.54,
+				"yearMin": 87.54
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "exercise move i",
+				"yearSum": 87.91,
+				"yearMax": 87.91,
+				"yearMin": 87.91
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "path for pt 3",
+				"yearSum": 85.72,
+				"yearMax": 85.72,
+				"yearMin": 85.72
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "clin prac iva",
+				"yearSum": 88.4,
+				"yearMax": 88.4,
+				"yearMin": 88.4
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "enrich physics 1",
+				"yearSum": 79.06,
+				"yearMax": 79.06,
+				"yearMin": 79.06
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "dynamics & waves",
+				"yearSum": 158.17,
+				"yearMax": 81.89,
+				"yearMin": 76.28
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intr phys eng i",
+				"yearSum": 220.44,
+				"yearMax": 74.41,
+				"yearMin": 72.8
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "elec & magnetism",
+				"yearSum": 70.66,
+				"yearMax": 70.66,
+				"yearMin": 70.66
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "energy & climate",
+				"yearSum": 77.05,
+				"yearMax": 77.05,
+				"yearMin": 77.05
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "comp phys",
+				"yearSum": 79.52,
+				"yearMax": 79.52,
+				"yearMin": 79.52
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cond matter i",
+				"yearSum": 84.31,
+				"yearMax": 84.31,
+				"yearMin": 84.31
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sp rlvty & elcmg",
+				"yearSum": 83.9,
+				"yearMax": 83.9,
+				"yearMin": 83.9
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "stat mechanics",
+				"yearSum": 85.83,
+				"yearMax": 85.83,
+				"yearMin": 85.83
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "rdiothrpy phy i",
+				"yearSum": 83.25,
+				"yearMax": 83.25,
+				"yearMin": 83.25
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "radioiso sci&med",
+				"yearSum": 82.88,
+				"yearMax": 82.88,
+				"yearMin": 82.88
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "env & sus concep",
+				"yearSum": 81.97,
+				"yearMax": 81.97,
+				"yearMin": 81.97
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "urb dsgn thr&met",
+				"yearSum": 92.07,
+				"yearMax": 92.07,
+				"yearMin": 92.07
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "quantat skills",
+				"yearSum": 86.37,
+				"yearMax": 86.37,
+				"yearMin": 86.37
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "plan pract mthds",
+				"yearSum": 85.42,
+				"yearMax": 85.42,
+				"yearMin": 85.42
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "sem r prpty dv&p",
+				"yearSum": 91.28,
+				"yearMax": 91.28,
+				"yearMin": 91.28
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro to politic",
+				"yearSum": 116.71,
+				"yearMax": 62.7,
+				"yearMin": 54.01
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "cur poli thought",
+				"yearSum": 75.11,
+				"yearMax": 75.11,
+				"yearMin": 75.11
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "intro global pol",
+				"yearSum": 74.04,
+				"yearMax": 74.04,
+				"yearMin": 74.04
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "federalsm canada",
+				"yearSum": 69.88,
+				"yearMax": 69.88,
+				"yearMin": 69.88
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "european integrt",
+				"yearSum": 76.44,
+				"yearMax": 76.44,
+				"yearMin": 76.44
+			},
+			{
+				"sections_year": 2016,
+				"sections_title": "nuc weapns cntrl",
+				"yearSum": 80.7,
+				"yearMax": 80.7,
+				"yearMin": 80.7
+			}
+		]
+	}
+

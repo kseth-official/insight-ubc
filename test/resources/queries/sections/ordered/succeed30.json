@@ -1,0 +1,204 @@
+{
+	"title": "succeed30",
+	"input": {
+		"WHERE": {
+			"OR": [
+				{
+					"AND": [
+						{
+							"GT": {
+								"sections_avg": 90
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "adhe"
+							}
+						}
+					]
+				},
+				{
+					"EQ": {
+						"sections_avg": 95
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_instructor"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "bishundayal, deonarine"
+		},
+		{
+			"sections_instructor": "vanwynsberghe, robert"
+		},
+		{
+			"sections_instructor": "falk, clifford"
+		},
+		{
+			"sections_instructor": "dumont, guy a"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "schultz, izabela"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "graefe, sara"
+		},
+		{
+			"sections_instructor": "svendsen, linda jane"
+		},
+		{
+			"sections_instructor": "medved, maureen"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "acheson, alison"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "galloway, steve"
+		},
+		{
+			"sections_instructor": "gallipoli, giovanni"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "petrina, stephen"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "vadeboncoeur, jennifer"
+		},
+		{
+			"sections_instructor": "zumbo, bruno"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "dixon, david"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "langager, graeme"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "langager, graeme"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "langager, graeme"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "phillips, craig"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "de longis, anita"
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": ""
+		},
+		{
+			"sections_instructor": "clark, natalie"
+		}
+	]
+}

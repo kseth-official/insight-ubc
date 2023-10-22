@@ -1,0 +1,21 @@
+{
+  "title": "filters",
+  "input": {
+      "WHERE":{
+
+         "AND" :[{"IS": {"tiny_dept": "atsc"}}, {"NOT":{"IS":{"tiny_dept":"rhsc"}}}]
+  
+        },
+  
+      "OPTIONS":{
+  
+         "COLUMNS":[
+  
+            "tiny_dept"  
+         ]
+  
+      }
+    },
+  "errorExpected": false,
+  "expected": [{"tiny_dept": "atsc"}]
+}

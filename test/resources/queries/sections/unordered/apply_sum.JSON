@@ -1,0 +1,71 @@
+{
+	"title": "c2 apply_sum",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_year",
+				"yearSum"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_year"
+			],
+			"APPLY": [
+				{
+					"yearSum": {
+						"SUM": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected":  [
+			{
+				"sections_year": 1900,
+				"yearSum": 1951361.15
+			},
+			{
+				"sections_year": 2007,
+				"yearSum": 204555.47
+			},
+			{
+				"sections_year": 2008,
+				"yearSum": 231930.24
+			},
+			{
+				"sections_year": 2009,
+				"yearSum": 304141.37
+			},
+			{
+				"sections_year": 2010,
+				"yearSum": 333567.33
+			},
+			{
+				"sections_year": 2011,
+				"yearSum": 348276.7
+			},
+			{
+				"sections_year": 2012,
+				"yearSum": 374118.26
+			},
+			{
+				"sections_year": 2013,
+				"yearSum": 389294.13
+			},
+			{
+				"sections_year": 2014,
+				"yearSum": 415205.24
+			},
+			{
+				"sections_year": 2015,
+				"yearSum": 428245.01
+			},
+			{
+				"sections_year": 2016,
+				"yearSum": 75438.12
+			}
+		]
+	}

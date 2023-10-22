@@ -1,0 +1,204 @@
+{
+	"title": "succeed28",
+	"input": {
+		"WHERE": {
+			"OR": [
+				{
+					"AND": [
+						{
+							"GT": {
+								"sections_avg": 90
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "adhe"
+							}
+						}
+					]
+				},
+				{
+					"EQ": {
+						"sections_avg": 95
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_title"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_title": "dev wkshp/sem"
+		},
+		{
+			"sections_title": "dev wkshp/sem"
+		},
+		{
+			"sections_title": "dev wkshp/sem"
+		},
+		{
+			"sections_title": "dev wkshp/sem"
+		},
+		{
+			"sections_title": "dev wkshp/sem"
+		},
+		{
+			"sections_title": "com adult educ"
+		},
+		{
+			"sections_title": "com adult educ"
+		},
+		{
+			"sections_title": "com adult educ"
+		},
+		{
+			"sections_title": "com adult educ"
+		},
+		{
+			"sections_title": "com adult educ"
+		},
+		{
+			"sections_title": "com adult educ"
+		},
+		{
+			"sections_title": "com adult educ"
+		},
+		{
+			"sections_title": "com adult educ"
+		},
+		{
+			"sections_title": "adul educ"
+		},
+		{
+			"sections_title": "adul educ"
+		},
+		{
+			"sections_title": "master eng proj"
+		},
+		{
+			"sections_title": "master eng proj"
+		},
+		{
+			"sections_title": "adlt psychpathlg"
+		},
+		{
+			"sections_title": "adlt psychpathlg"
+		},
+		{
+			"sections_title": "m.sc major essay"
+		},
+		{
+			"sections_title": "m.sc major essay"
+		},
+		{
+			"sections_title": "thesis"
+		},
+		{
+			"sections_title": "thesis"
+		},
+		{
+			"sections_title": "thesis"
+		},
+		{
+			"sections_title": "thesis"
+		},
+		{
+			"sections_title": "thesis"
+		},
+		{
+			"sections_title": "thesis"
+		},
+		{
+			"sections_title": "thesis"
+		},
+		{
+			"sections_title": "spc tpcs macroec"
+		},
+		{
+			"sections_title": "spc tpcs macroec"
+		},
+		{
+			"sections_title": "ict educ ethics"
+		},
+		{
+			"sections_title": "ict educ ethics"
+		},
+		{
+			"sections_title": "coll&uni teachng"
+		},
+		{
+			"sections_title": "mult des anal rs"
+		},
+		{
+			"sections_title": "mult des anal rs"
+		},
+		{
+			"sections_title": "kin project"
+		},
+		{
+			"sections_title": "spec tpcs kin"
+		},
+		{
+			"sections_title": "spec tpcs kin"
+		},
+		{
+			"sections_title": "algb geometry i"
+		},
+		{
+			"sections_title": "algb geometry i"
+		},
+		{
+			"sections_title": "hydrmtllgcl rctr"
+		},
+		{
+			"sections_title": "hydrmtllgcl rctr"
+		},
+		{
+			"sections_title": "masters thesis"
+		},
+		{
+			"sections_title": "ubc singers"
+		},
+		{
+			"sections_title": "ubc singers"
+		},
+		{
+			"sections_title": "ubc singers"
+		},
+		{
+			"sections_title": "ubc singers"
+		},
+		{
+			"sections_title": "ubc singers"
+		},
+		{
+			"sections_title": "ubc singers"
+		},
+		{
+			"sections_title": "mntl hlth concrn"
+		},
+		{
+			"sections_title": "mntl hlth concrn"
+		},
+		{
+			"sections_title": "msc thesis"
+		},
+		{
+			"sections_title": "health psych"
+		},
+		{
+			"sections_title": "health psych"
+		},
+		{
+			"sections_title": "eval src evidenc"
+		},
+		{
+			"sections_title": "directed study"
+		}
+	]
+}

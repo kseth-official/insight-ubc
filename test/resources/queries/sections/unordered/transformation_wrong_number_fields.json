@@ -1,0 +1,29 @@
+{
+	"title": "transformations wrong number of fields",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_title",
+				"overallAvg"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_title"
+			],
+			"APPLY": [
+				{
+					"overallAvg": {
+						"AVG": "sections_avg"
+					}
+				}
+			],
+			"APPLE": [
+				"eat"
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

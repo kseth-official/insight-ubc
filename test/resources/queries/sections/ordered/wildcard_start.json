@@ -1,0 +1,21 @@
+{
+  "title": "wildcard_start",
+  "input": {
+      "WHERE":{
+
+         "AND" :[{"IS": {"tiny_dept": "a*"}}]
+  
+        },
+  
+      "OPTIONS":{
+  
+         "COLUMNS":[
+  
+            "tiny_dept"  
+         ]
+  
+      }
+    },
+  "errorExpected": false,
+  "expected": [{"tiny_dept": "atsc"}]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "invalid_field",
+  "input": {
+      "WHERE":{
+
+         "AND" :[{"IS": {"tiny_dept": "atsc"}}, {"NOT":{"IS":{"tiny_dept":"rhsc"}}}]
+  
+        },
+  
+      "OPTIONS":{
+  
+         "COLUMNS":[
+  
+            "tiny_banana"  
+         ]
+  
+      }
+    },
+  "errorExpected": true,
+  "expected": "InsightError"
+}

@@ -1,0 +1,26 @@
+{
+	"title": "c2 section uses room keys",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_furniture",
+				"overallAvg"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_furniture"
+			],
+			"APPLY": [
+				{
+					"overallAvg": {
+						"AVG": "sections_instructor"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

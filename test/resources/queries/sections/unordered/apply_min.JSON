@@ -1,0 +1,71 @@
+{
+	"title": "c2 apply_min",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_year",
+				"minPass"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_year"
+			],
+			"APPLY": [
+				{
+					"minPass": {
+						"MIN": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected":  [
+			{
+				"sections_year": 1900,
+				"minPass": 0
+			},
+			{
+				"sections_year": 2007,
+				"minPass": 1
+			},
+			{
+				"sections_year": 2008,
+				"minPass": 1
+			},
+			{
+				"sections_year": 2009,
+				"minPass": 0
+			},
+			{
+				"sections_year": 2010,
+				"minPass": 1
+			},
+			{
+				"sections_year": 2011,
+				"minPass": 1
+			},
+			{
+				"sections_year": 2012,
+				"minPass": 1
+			},
+			{
+				"sections_year": 2013,
+				"minPass": 0
+			},
+			{
+				"sections_year": 2014,
+				"minPass": 1
+			},
+			{
+				"sections_year": 2015,
+				"minPass": 1
+			},
+			{
+				"sections_year": 2016,
+				"minPass": 0
+			}
+		]
+	}

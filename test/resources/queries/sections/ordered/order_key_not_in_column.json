@@ -1,0 +1,40 @@
+{
+	"title": "In sections dataset sections grouped by Year and Fail, find all entries; show Year, Fail and countCourse, where countCourse is the COUNT of Department and countFail is the COUNT of Fail; sort in descending order by countCourse and countFail.",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_year",
+				"sections_fail",
+				"countCourse"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"countCourse",
+					"countFail"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_year",
+				"sections_fail"
+			],
+			"APPLY": [
+				{
+					"countCourse": {
+						"COUNT": "sections_dept"
+					}
+				},
+				{
+					"countFail": {
+						"COUNT": "sections_fail"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}
